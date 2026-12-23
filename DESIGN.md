@@ -1,0 +1,3 @@
+# Even the Student Council Has Its Holes! visual language
+
+Ink-blue, tomato-red and cream paper form a bold hand-drawn comic bulletin with stamped printouts and ledger rules. Each page includes original fan-inspired art and a live local model; the first agenda reorders illustrated character slips and changes sample votes and print format. Wholesome school administration only. No real student records, profiling or external actions. Reversible actions, keyboard-operable controls, safe text rendering, no external requests and responsive layouts support 930, 390 and 320 px widths. Local exports are user-triggered.

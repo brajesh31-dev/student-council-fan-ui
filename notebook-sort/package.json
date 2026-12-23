@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/council-notebook-sort",
+  "version": "0.1.0",
+  "description": "Sort fictional notebook supplies by quantity or name and filter low stock.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "notebook-sort.css",
+    "notebook-sort.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/student-council-fan-ui.git",
+    "directory": "notebook-sort"
+  }
+}

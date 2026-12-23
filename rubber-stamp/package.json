@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/council-rubber-stamp",
+  "version": "0.1.0",
+  "description": "Design a reversible decorative fictional office stamp with editable label, ink and rotation.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "rubber-stamp.css",
+    "rubber-stamp.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/student-council-fan-ui.git",
+    "directory": "rubber-stamp"
+  }
+}

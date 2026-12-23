@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/council-reading-pace",
+  "version": "0.1.0",
+  "description": "Estimate remaining fictional book-reading sessions from pages read and pages per session.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "reading-pace.css",
+    "reading-pace.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/student-council-fan-ui.git",
+    "directory": "reading-pace"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/council-notice-proof",
+  "version": "0.1.0",
+  "description": "Compose a fictional notice, count words and characters and flag empty title or text over a chosen limit.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "notice-proof.css",
+    "notice-proof.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/student-council-fan-ui.git",
+    "directory": "notice-proof"
+  }
+}

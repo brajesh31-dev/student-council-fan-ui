@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/council-bulletin-agenda",
+  "version": "0.1.0",
+  "description": "Reorder illustrated agenda slips, tally fictional sample votes and switch the print layout. Undo each change.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "bulletin-agenda.css",
+    "bulletin-agenda.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/student-council-fan-ui.git",
+    "directory": "bulletin-agenda"
+  }
+}

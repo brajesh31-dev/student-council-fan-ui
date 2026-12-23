@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/council-sequence-cards",
+  "version": "0.1.0",
+  "description": "Reorder mixed-up fictional club procedures with reversible up/down controls and test the result.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "sequence-cards.css",
+    "sequence-cards.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/student-council-fan-ui.git",
+    "directory": "sequence-cards"
+  }
+}

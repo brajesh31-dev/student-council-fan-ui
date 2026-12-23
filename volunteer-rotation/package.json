@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/council-volunteer-rotation",
+  "version": "0.1.0",
+  "description": "Generate a rotating fictional duty schedule for four classmates without duplicate assignments on one day.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "volunteer-rotation.css",
+    "volunteer-rotation.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/student-council-fan-ui.git",
+    "directory": "volunteer-rotation"
+  }
+}

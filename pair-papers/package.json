@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/council-pair-papers",
+  "version": "0.1.0",
+  "description": "Find matching pairs of printed stationery symbols, hide unmatched cards and track the matched total.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "pair-papers.css",
+    "pair-papers.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/student-council-fan-ui.git",
+    "directory": "pair-papers"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/council-booth-map",
+  "version": "0.1.0",
+  "description": "Assign a fictional festival booth to one of six map squares, reject duplicate booth placement and clear any square.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "booth-map.css",
+    "booth-map.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/student-council-fan-ui.git",
+    "directory": "booth-map"
+  }
+}

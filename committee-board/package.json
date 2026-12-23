@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/council-committee-board",
+  "version": "0.1.0",
+  "description": "Allocate fictional committee tasks by urgency and mark them done; show remaining priorities.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "committee-board.css",
+    "committee-board.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/student-council-fan-ui.git",
+    "directory": "committee-board"
+  }
+}

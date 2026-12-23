@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/council-meeting-clock",
+  "version": "0.1.0",
+  "description": "Allocate fictional meeting minutes to discussion categories and show spare time or overrun.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "meeting-clock.css",
+    "meeting-clock.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/student-council-fan-ui.git",
+    "directory": "meeting-clock"
+  }
+}

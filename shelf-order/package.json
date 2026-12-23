@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/council-shelf-order",
+  "version": "0.1.0",
+  "description": "Sort fictional books by call number, compare the current shelf order and undo individual swaps.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "shelf-order.css",
+    "shelf-order.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/student-council-fan-ui.git",
+    "directory": "shelf-order"
+  }
+}

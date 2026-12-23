@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/council-checkout-queue",
+  "version": "0.1.0",
+  "description": "Process fictional library return cards in first-in first-out order, add requests and undo the latest processed item.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "checkout-queue.css",
+    "checkout-queue.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/student-council-fan-ui.git",
+    "directory": "checkout-queue"
+  }
+}

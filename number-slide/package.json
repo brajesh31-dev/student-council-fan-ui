@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/council-number-slide",
+  "version": "0.1.0",
+  "description": "Slide adjacent numbers into an empty slot to solve a deterministic 3-by-3 puzzle; count moves and reset.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "number-slide.css",
+    "number-slide.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/student-council-fan-ui.git",
+    "directory": "number-slide"
+  }
+}

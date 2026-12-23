@@ -1,0 +1,52 @@
+{
+  "name": "@brajesh31-dev/student-council-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original functional comic council bulletin components inspired by Even the Student Council Has Its Holes!, unofficial fan UI.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "bulletin-agenda",
+    "committee-board",
+    "point-ledger",
+    "volunteer-rotation",
+    "meeting-clock",
+    "paper-estimator",
+    "notice-proof",
+    "notebook-sort",
+    "rubber-stamp",
+    "newsletter-grid",
+    "booth-map",
+    "table-capacity",
+    "event-slots",
+    "print-sign",
+    "equipment-list",
+    "shelf-order",
+    "checkout-queue",
+    "genre-index",
+    "library-map",
+    "reading-pace",
+    "number-slide",
+    "color-cross",
+    "desk-layout",
+    "sequence-cards",
+    "pair-papers"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/student-council-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "council-bulletin",
+    "school-office-tools",
+    "paper-puzzles",
+    "accessibility"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/council-desk-layout",
+  "version": "0.1.0",
+  "description": "Adjust a schematic fictional classroom desk arrangement and count empty positions using row, column and aisle toggles.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "desk-layout.css",
+    "desk-layout.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/student-council-fan-ui.git",
+    "directory": "desk-layout"
+  }
+}

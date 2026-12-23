@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/council-genre-index",
+  "version": "0.1.0",
+  "description": "Search the fictional school library by title and genre, with a count of matching books.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "genre-index.css",
+    "genre-index.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/student-council-fan-ui.git",
+    "directory": "genre-index"
+  }
+}

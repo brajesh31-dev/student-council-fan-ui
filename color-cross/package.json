@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/council-color-cross",
+  "version": "0.1.0",
+  "description": "Toggle a tile and its orthogonal neighbors in a deterministic color puzzle; undo individual moves.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "color-cross.css",
+    "color-cross.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/student-council-fan-ui.git",
+    "directory": "color-cross"
+  }
+}

@@ -26,6 +26,8 @@ jobs:
       # Full extraction avoids the observed failed overlay-base extraction.
       CODEQL_OVERLAY_DATABASE_MODE: none
       CODEQL_ACTION_FILE_COVERAGE_ON_PRS: 'true'
+      # These maintained source files have long lines; extract them rather than treating them as minified bundles.
+      CODEQL_EXTRACTOR_JAVASCRIPT_ALLOW_MINIFIED_FILES: 'true'
     steps:
       - name: Check out source
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
@@ -48,10 +50,7 @@ jobs:
           languages: ${{ matrix.language }}
           build-mode: none
           source-root: .
-          config: |
-            paths:
-              - '**'
-              - '.github/workflows'
+          # No paths filters: analyze the complete checkout.
       - name: Analyze and upload security results
         uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
         with:

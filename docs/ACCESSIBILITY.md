@@ -1,0 +1,7 @@
+# Native accessibility review
+
+Native labels, named controls, visible focus, explicit disabled state, text count/validation support use. Tab through gallery search/categories, Try, standalone and iframe. Enter/Space and native range/select arrows. Bulletin Agenda preserves focus after move and falls back to enabled opposite edge action; retain actual behavior and print-media preview (no actual printing). Other dynamic committee rows, booth cells, event lists, library queue, shelf swaps and puzzle controls may replace focused nodes, inspect actual keyboard behavior.
+
+Read non-color status: mock vote count, urgent count, point balance/insufficient, sheet count vs capped illustration, title/limit status, table unassigned and equipment deficit, shelf order, library toy label, puzzle state and desk glyph count. Decorative stamp not actual approval, Print Sign and Library Map not real directions. No audio dependence or actual records.
+
+At 930/390/320 CSS px verify after interaction as well as initial, 200% zoom/reflow, long neutral labels/wrapping, contrast, focus and reduced motion. Manual assistive technology and changed status review separate from pointer tests. Strict consumer provides compatible native markup and cleared art; installed response integrity not certification. Report exact SHA/digest, browser/viewport, assistive tech and synthetic steps expected/observed. [Testing](TESTING.md), [Support](../SUPPORT.md).

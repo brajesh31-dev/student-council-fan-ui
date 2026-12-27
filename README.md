@@ -36,35 +36,35 @@ The actual gallery categories:
 
 ## Components
 
-All source pages and 26 existing illustration references are preserved. Proposed package identities do not assert publication; Bulletin Agenda and Volunteer Rotation remain source-only due fixed artwork/named runtime or named runtime respectively.
+All source pages and 26 existing illustration references are preserved. 23 individual original-code GitHub versions and the umbrella have been verified; Bulletin Agenda and Volunteer Rotation remain source-only due fixed artwork/named runtime or named runtime respectively.
 
-| Group | Chapter and source art | Functional model | Proposed strict v0.1.0 |
+| Group | Chapter and source art | Functional model | Verified GitHub strict v0.1.0 |
 |---|---|---|---|
 | Council | ![Existing Bulletin Agenda illustration](bulletin-agenda/assets/bulletin-agenda.webp) [Bulletin Agenda](bulletin-agenda/) | Reorder illustrated agenda slips, tally fictional sample votes and switch the print layout. Undo each change. | Source-only (fixed artwork/named runtime) |
-| Council | ![Existing Committee Board illustration](committee-board/assets/committee-board.webp) [Committee Board](committee-board/) | Allocate fictional committee tasks by urgency and mark them done; show remaining priorities. | @brajesh31-dev/council-committee-board@0.1.0 candidate |
-| Council | ![Existing Point Ledger illustration](point-ledger/assets/point-ledger.webp) [Point Ledger](point-ledger/) | Track a fictional 100-point stationery budget, reject spending above balance and reverse a transaction. | @brajesh31-dev/council-point-ledger@0.1.0 candidate |
+| Council | ![Existing Committee Board illustration](committee-board/assets/committee-board.webp) [Committee Board](committee-board/) | Allocate fictional committee tasks by urgency and mark them done; show remaining priorities. | @brajesh31-dev/council-committee-board@0.1.0 (GitHub verified) |
+| Council | ![Existing Point Ledger illustration](point-ledger/assets/point-ledger.webp) [Point Ledger](point-ledger/) | Track a fictional 100-point stationery budget, reject spending above balance and reverse a transaction. | @brajesh31-dev/council-point-ledger@0.1.0 (GitHub verified) |
 | Council | ![Existing Volunteer Rotation illustration](volunteer-rotation/assets/volunteer-rotation.webp) [Volunteer Rotation](volunteer-rotation/) | Generate a rotating fictional duty schedule for four classmates without duplicate assignments on one day. | Source-only (named runtime) |
-| Council | ![Existing Meeting Clock illustration](meeting-clock/assets/meeting-clock.webp) [Meeting Clock](meeting-clock/) | Allocate fictional meeting minutes to discussion categories and show spare time or overrun. | @brajesh31-dev/council-meeting-clock@0.1.0 candidate |
-| Stationery | ![Existing Paper Estimator illustration](paper-estimator/assets/paper-estimator.webp) [Paper Estimator](paper-estimator/) | Calculate required sheets, leftovers and bundles from print count and copies per sheet. | @brajesh31-dev/council-paper-estimator@0.1.0 candidate |
-| Stationery | ![Existing Notice Proof illustration](notice-proof/assets/notice-proof.webp) [Notice Proof](notice-proof/) | Compose a fictional notice, count words and characters and flag empty title or text over a chosen limit. | @brajesh31-dev/council-notice-proof@0.1.0 candidate |
-| Stationery | ![Existing Notebook Sort illustration](notebook-sort/assets/notebook-sort.webp) [Notebook Sort](notebook-sort/) | Sort fictional notebook supplies by quantity or name and filter low stock. | @brajesh31-dev/council-notebook-sort@0.1.0 candidate |
-| Stationery | ![Existing Rubber Stamp illustration](rubber-stamp/assets/rubber-stamp.webp) [Rubber Stamp](rubber-stamp/) | Decorative editable label, ink and rotation with Reset to defaults; no official stamp or credential. | @brajesh31-dev/council-rubber-stamp@0.1.0 candidate |
-| Stationery | ![Existing Newsletter Grid illustration](newsletter-grid/assets/newsletter-grid.webp) [Newsletter Grid](newsletter-grid/) | Move selected section to front and change column count; no actual newsletter publishing. | @brajesh31-dev/council-newsletter-grid@0.1.0 candidate |
-| Festival | ![Existing Booth Map illustration](booth-map/assets/booth-map.webp) [Booth Map](booth-map/) | Assign a fictional festival booth to one of six map squares, reject duplicate booth placement and clear any square. | @brajesh31-dev/council-booth-map@0.1.0 candidate |
-| Festival | ![Existing Table Capacity illustration](table-capacity/assets/table-capacity.webp) [Table Capacity](table-capacity/) | Allocate fictional guests across tables with a seat limit and calculate unassigned guests. | @brajesh31-dev/council-table-capacity@0.1.0 candidate |
-| Festival | ![Existing Event Slots illustration](event-slots/assets/event-slots.webp) [Event Slots](event-slots/) | Exact room/time key duplicate rejection and removal; no duration overlap or actual booking. | @brajesh31-dev/council-event-slots@0.1.0 candidate |
-| Festival | ![Existing Print Sign illustration](print-sign/assets/print-sign.webp) [Print Sign](print-sign/) | Create a printable fictional event sign with a directional arrow and orientation preview. | @brajesh31-dev/council-print-sign@0.1.0 candidate |
-| Festival | ![Existing Equipment List illustration](equipment-list/assets/equipment-list.webp) [Equipment List](equipment-list/) | Check fictional equipment quantities against requested quantities, calculate deficits and mark fulfilled. | @brajesh31-dev/council-equipment-list@0.1.0 candidate |
-| Library | ![Existing Shelf Order illustration](shelf-order/assets/shelf-order.webp) [Shelf Order](shelf-order/) | Sort fictional books by call number, compare the current shelf order and undo individual swaps. | @brajesh31-dev/council-shelf-order@0.1.0 candidate |
-| Library | ![Existing Checkout Queue illustration](checkout-queue/assets/checkout-queue.webp) [Checkout Queue](checkout-queue/) | Process fictional library return cards in first-in first-out order, add requests and undo the latest processed item. | @brajesh31-dev/council-checkout-queue@0.1.0 candidate |
-| Library | ![Existing Genre Index illustration](genre-index/assets/genre-index.webp) [Genre Index](genre-index/) | Search the fictional school library by title and genre, with a count of matching books. | @brajesh31-dev/council-genre-index@0.1.0 candidate |
-| Library | ![Existing Library Map illustration](library-map/assets/library-map.webp) [Library Map](library-map/) | Fixed paper 3×3 cell highlight, no actual floor plan or navigation. | @brajesh31-dev/council-library-map@0.1.0 candidate |
-| Library | ![Existing Reading Pace illustration](reading-pace/assets/reading-pace.webp) [Reading Pace](reading-pace/) | Estimate remaining fictional book-reading sessions from pages read and pages per session. | @brajesh31-dev/council-reading-pace@0.1.0 candidate |
-| Puzzles | ![Existing Number Slide illustration](number-slide/assets/number-slide.webp) [Number Slide](number-slide/) | Slide adjacent numbers into an empty slot to solve a deterministic 3-by-3 puzzle; count moves and reset. | @brajesh31-dev/council-number-slide@0.1.0 candidate |
-| Puzzles | ![Existing Color Cross illustration](color-cross/assets/color-cross.webp) [Color Cross](color-cross/) | Toggle a tile and its orthogonal neighbors in a deterministic color puzzle; undo individual moves. | @brajesh31-dev/council-color-cross@0.1.0 candidate |
-| Puzzles | ![Existing Desk Layout illustration](desk-layout/assets/desk-layout.webp) [Desk Layout](desk-layout/) | Adjust a schematic fictional classroom desk arrangement and count empty positions using row, column and aisle toggles. | @brajesh31-dev/council-desk-layout@0.1.0 candidate |
-| Puzzles | ![Existing Sequence Cards illustration](sequence-cards/assets/sequence-cards.webp) [Sequence Cards](sequence-cards/) | Reorder mixed-up fictional club procedures with reversible up/down controls and test the result. | @brajesh31-dev/council-sequence-cards@0.1.0 candidate |
-| Puzzles | ![Existing Pair Papers illustration](pair-papers/assets/pair-papers.webp) [Pair Papers](pair-papers/) | Find matching pairs of printed stationery symbols, hide unmatched cards and track the matched total. | @brajesh31-dev/council-pair-papers@0.1.0 candidate |
+| Council | ![Existing Meeting Clock illustration](meeting-clock/assets/meeting-clock.webp) [Meeting Clock](meeting-clock/) | Allocate fictional meeting minutes to discussion categories and show spare time or overrun. | @brajesh31-dev/council-meeting-clock@0.1.0 (GitHub verified) |
+| Stationery | ![Existing Paper Estimator illustration](paper-estimator/assets/paper-estimator.webp) [Paper Estimator](paper-estimator/) | Calculate required sheets, leftovers and bundles from print count and copies per sheet. | @brajesh31-dev/council-paper-estimator@0.1.0 (GitHub verified) |
+| Stationery | ![Existing Notice Proof illustration](notice-proof/assets/notice-proof.webp) [Notice Proof](notice-proof/) | Compose a fictional notice, count words and characters and flag empty title or text over a chosen limit. | @brajesh31-dev/council-notice-proof@0.1.0 (GitHub verified) |
+| Stationery | ![Existing Notebook Sort illustration](notebook-sort/assets/notebook-sort.webp) [Notebook Sort](notebook-sort/) | Sort fictional notebook supplies by quantity or name and filter low stock. | @brajesh31-dev/council-notebook-sort@0.1.0 (GitHub verified) |
+| Stationery | ![Existing Rubber Stamp illustration](rubber-stamp/assets/rubber-stamp.webp) [Rubber Stamp](rubber-stamp/) | Decorative editable label, ink and rotation with Reset to defaults; no official stamp or credential. | @brajesh31-dev/council-rubber-stamp@0.1.0 (GitHub verified) |
+| Stationery | ![Existing Newsletter Grid illustration](newsletter-grid/assets/newsletter-grid.webp) [Newsletter Grid](newsletter-grid/) | Move selected section to front and change column count; no actual newsletter publishing. | @brajesh31-dev/council-newsletter-grid@0.1.0 (GitHub verified) |
+| Festival | ![Existing Booth Map illustration](booth-map/assets/booth-map.webp) [Booth Map](booth-map/) | Assign a fictional festival booth to one of six map squares, reject duplicate booth placement and clear any square. | @brajesh31-dev/council-booth-map@0.1.0 (GitHub verified) |
+| Festival | ![Existing Table Capacity illustration](table-capacity/assets/table-capacity.webp) [Table Capacity](table-capacity/) | Allocate fictional guests across tables with a seat limit and calculate unassigned guests. | @brajesh31-dev/council-table-capacity@0.1.0 (GitHub verified) |
+| Festival | ![Existing Event Slots illustration](event-slots/assets/event-slots.webp) [Event Slots](event-slots/) | Exact room/time key duplicate rejection and removal; no duration overlap or actual booking. | @brajesh31-dev/council-event-slots@0.1.0 (GitHub verified) |
+| Festival | ![Existing Print Sign illustration](print-sign/assets/print-sign.webp) [Print Sign](print-sign/) | Create a printable fictional event sign with a directional arrow and orientation preview. | @brajesh31-dev/council-print-sign@0.1.0 (GitHub verified) |
+| Festival | ![Existing Equipment List illustration](equipment-list/assets/equipment-list.webp) [Equipment List](equipment-list/) | Check fictional equipment quantities against requested quantities, calculate deficits and mark fulfilled. | @brajesh31-dev/council-equipment-list@0.1.0 (GitHub verified) |
+| Library | ![Existing Shelf Order illustration](shelf-order/assets/shelf-order.webp) [Shelf Order](shelf-order/) | Sort fictional books by call number, compare the current shelf order and undo individual swaps. | @brajesh31-dev/council-shelf-order@0.1.0 (GitHub verified) |
+| Library | ![Existing Checkout Queue illustration](checkout-queue/assets/checkout-queue.webp) [Checkout Queue](checkout-queue/) | Process fictional library return cards in first-in first-out order, add requests and undo the latest processed item. | @brajesh31-dev/council-checkout-queue@0.1.0 (GitHub verified) |
+| Library | ![Existing Genre Index illustration](genre-index/assets/genre-index.webp) [Genre Index](genre-index/) | Search the fictional school library by title and genre, with a count of matching books. | @brajesh31-dev/council-genre-index@0.1.0 (GitHub verified) |
+| Library | ![Existing Library Map illustration](library-map/assets/library-map.webp) [Library Map](library-map/) | Fixed paper 3×3 cell highlight, no actual floor plan or navigation. | @brajesh31-dev/council-library-map@0.1.0 (GitHub verified) |
+| Library | ![Existing Reading Pace illustration](reading-pace/assets/reading-pace.webp) [Reading Pace](reading-pace/) | Estimate remaining fictional book-reading sessions from pages read and pages per session. | @brajesh31-dev/council-reading-pace@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Number Slide illustration](number-slide/assets/number-slide.webp) [Number Slide](number-slide/) | Slide adjacent numbers into an empty slot to solve a deterministic 3-by-3 puzzle; count moves and reset. | @brajesh31-dev/council-number-slide@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Color Cross illustration](color-cross/assets/color-cross.webp) [Color Cross](color-cross/) | Toggle a tile and its orthogonal neighbors in a deterministic color puzzle; undo individual moves. | @brajesh31-dev/council-color-cross@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Desk Layout illustration](desk-layout/assets/desk-layout.webp) [Desk Layout](desk-layout/) | Adjust a schematic fictional classroom desk arrangement and count empty positions using row, column and aisle toggles. | @brajesh31-dev/council-desk-layout@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Sequence Cards illustration](sequence-cards/assets/sequence-cards.webp) [Sequence Cards](sequence-cards/) | Reorder mixed-up fictional club procedures with reversible up/down controls and test the result. | @brajesh31-dev/council-sequence-cards@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Pair Papers illustration](pair-papers/assets/pair-papers.webp) [Pair Papers](pair-papers/) | Find matching pairs of printed stationery symbols, hide unmatched cards and track the matched total. | @brajesh31-dev/council-pair-papers@0.1.0 (GitHub verified) |
 
 ## Worked chapter recipes
 
@@ -282,7 +282,7 @@ flowchart TD
   D --> E[Fictional local state]
   E --> F[Text, CSS or decorative SVG]
   E --> G[Optional local file definition]
-  H[Strict candidate archive] --> I[Actual installed JS and CSS]
+  H[Strict original-code archive] --> I[Actual installed JS and CSS]
   I --> J[Compatible isolated host document]
   J --> K[Exact response bytes and state evidence]
 ```
@@ -291,13 +291,13 @@ Strict consumers supply their own compatible labels, IDs, cleared visuals and lo
 
 ## Strict distribution
 
-Baseline 9015ae34cfa1eb1693ed14deaae440d4ccd7edf9. This documentation audit establishes no historical release or registry availability; original manifest version is not publication. Private source guards are planned for all 26 illustrated manifests while retaining their names and versions. Source archive verifier expects illustrated HTML/WebP, not candidate proof.
+Baseline 9015ae34cfa1eb1693ed14deaae440d4ccd7edf9. This documentation audit establishes no historical release or registry availability; original manifest version is not publication. Private source guards are enabled for all 26 illustrated manifests while retaining their names and versions. Source archive verifier expects illustrated HTML/WebP, not strict original-code distribution proof.
 
-Proposed strict v0.1.0: 23 reviewed generic original JS/CSS pairs plus umbrella @brajesh31-dev/student-council-fan-ui; Bulletin Agenda and Volunteer Rotation held source-only because of fixed artwork and named runtime or named runtime respectively. No rewriting to force eligibility. Three destination/scope forms (organization GitHub, personal npm, organization npm) imply 24 identities each, 72 offline archive variants once built and verified (48 personal and organization npm forms, remaining 24 GitHub form). Public npm staging deferred.
+Verified GitHub strict v0.1.0: 23 reviewed generic original JS/CSS pairs plus umbrella @brajesh31-dev/student-council-fan-ui; Bulletin Agenda and Volunteer Rotation held source-only because of fixed artwork and named runtime or named runtime respectively. No rewriting to force eligibility. Three destination/scope forms (organization GitHub, personal npm, organization npm) contain 24 identities each, 72 offline-verified archive variants (48 personal and organization npm forms, remaining 24 GitHub form). Public npm staging deferred.
 
 Strict packages omit HTML, all source or neutral replacement art, examples, new source-side types, named franchise values, media/audio/tools/dependencies. Allow exact original eligible scripts/styles, approved code-focused docs/license/metadata only.
 
-When an actual verified archive exists, install in isolated consumer:
+For a verified release archive, install in isolated consumer:
 
     npm install --offline --ignore-scripts --no-package-lock /path/to/verified-code-only.tgz
 
@@ -309,7 +309,7 @@ Existing suite defines all 25 chapters at 930, 390 and 320 CSS pixels (75 cases)
 
     TEST_ONLY=paper-estimator,notice-proof,color-cross node tools/test-components.cjs
 
-Source and archive/browser installed proof remain independent. Existing source offline archive verifier covers 26 art-bearing manifests; it is not strict candidate verification. Do not claim source/browser, Pages, CodeQL/advisory, release or package verification from documentation. See [Testing](docs/TESTING.md).
+Source and archive/browser installed proof remain independent. Existing source offline archive verifier covers 26 art-bearing manifests; it is not strict candidate verification. Separate hosted verification and actual registry/release evidence are recorded below. See [Testing](docs/TESTING.md).
 
 Native labels and focus-visible styles, text count/validation, keyboard controls and reduced motion require actual review. Rebuilt agenda cards, committee rows, shelf and puzzle cells may replace focused nodes; test after updates. Decorative paper geometry and model points are not money, real floor plans or actual navigation guidance. No certification. See [Accessibility](docs/ACCESSIBILITY.md).
 
@@ -318,10 +318,20 @@ Native labels and focus-visible styles, text count/validation, keyboard controls
 | Guide | Purpose |
 |---|---|
 | [Architecture](docs/ARCHITECTURE.md), [Installation](docs/INSTALLATION.md) | Native source and strict host |
-| [Packages](docs/PACKAGES.md), [Release](docs/RELEASE.md) | Strict candidate and independent evidence |
+| [Packages](docs/PACKAGES.md), [Release](docs/RELEASE.md) | Strict original-code and independent evidence |
 | [Testing](docs/TESTING.md), [Accessibility](docs/ACCESSIBILITY.md) | Native state and remaining limits |
 | [Security](SECURITY.md), [Privacy](PRIVACY.md) | Private reports and synthetic local data |
 | [Design](DESIGN.md), [Notice](NOTICE.md), [License](LICENSE) | Rights and design |
 | [Contributing](CONTRIBUTING.md), [Support](SUPPORT.md), [Conduct](CODE_OF_CONDUCT.md), [Changelog](CHANGELOG.md) | Meaningful maintenance |
 
 No actual votes, booking, finance, student records, communications, printing, navigation, targeting, music/audio or file export performed by this audit.
+
+## Verified distribution
+
+The [release inventory](docs/STAGING-INVENTORY.md) records 24 public GitHub package versions and named prereleases (23 controls plus umbrella) with 72 matching release attachments; 48 npm scope-specific archives are prepared offline, not submitted.
+
+    npm install @brajesh31-dev/student-council-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+
+### Public versioned downloads
+
+[Umbrella v0.1.0 archive](https://github.com/brajesh31-dev/student-council-fan-ui/releases/download/v0.1.0/brajesh31-dev-student-council-fan-ui-0.1.0.tgz) · [Paper Estimator v0.1.0 archive](https://github.com/brajesh31-dev/student-council-fan-ui/releases/download/paper-estimator-v0.1.0/brajesh31-dev-council-paper-estimator-0.1.0.tgz). Both downloaded without authentication, matched their recorded SHA-256, and installed independently in clean offline consumers with scripts disabled. GitHub Packages may require registry authentication; use versioned release links rather than Latest for previews.

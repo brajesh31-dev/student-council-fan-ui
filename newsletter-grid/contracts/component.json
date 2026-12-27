@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "newsletter-grid",
+  "baselineCommit": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "source": {
+    "entry": "index.html",
+    "script": "newsletter-grid.js",
+    "style": "newsletter-grid.css",
+    "art": "assets/newsletter-grid.webp",
+    "sha256": {
+      "index.html": "3a2b782023bd361789751b32889832ab072b8b0bb899ebfdf71524c0f7dcfcb6",
+      "newsletter-grid.js": "02d23892a502c2e579e54df0f5d29e472b9473b02aceb12085ebc89551202001",
+      "newsletter-grid.css": "c62673905a7f781247f2ffb2a1ea867894fea7fbcdea3d097325b2b08171b9f8",
+      "assets/newsletter-grid.webp": "e1416b2922f05fbd14994644dadb2c13aff99c0baec48ba94a19d07d293525cd"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/council-newsletter-grid",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#columns",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "columns"
+      }
+    },
+    {
+      "selector": "#section",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "section"
+      }
+    },
+    {
+      "selector": "#move",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "move"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#newsletter",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "newsletter",
+        "class": "news"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Three fixed section titles, column choice changes CSS grid width, not contents. Move selected to front, unique array preserved; no-op already first. Cards COL ordinal means sequence position, not CSS column index. There is no reset except reload, no actual newsletter publication or message."
+}

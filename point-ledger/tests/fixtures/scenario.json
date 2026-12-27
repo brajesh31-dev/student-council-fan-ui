@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "point-ledger",
+  "sourceSha256": "5e9d8c4baadefa8c28a070cff02af25d86d807c555bbfd967d874fdfefb26bff",
+  "scenario": "Fixed 100 invented points. Record requires trimmed nonempty item and integer amount1..remaining; duplicates separate, over-budget rejected. Accepted status Recorded fictionally; Undo pops last accepted and redraws, status may remain. No real finance, purchase or currency.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#balance",
+      "expected": "100 points left"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#spend"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#balance",
+          "expected": "85 points left"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#amount",
+        "value": "100"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#balance",
+          "expected": "85 points left"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#spend"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Invalid item or insufficient points"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#balance",
+          "expected": "100 points left"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}

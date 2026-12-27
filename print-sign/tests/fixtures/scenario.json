@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "component": "print-sign",
+  "scenario": "Source-specific Print Sign native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "LANDSCAPE"
+    },
+    {
+      "kind": "text",
+      "selector": "#arrow",
+      "expected": "\u2192"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#orientation",
+        "value": "Portrait"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "PORTRAIT"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#sign",
+          "name": "data-orientation",
+          "expected": "Portrait"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#direction",
+        "value": "\u2190"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#arrow",
+          "expected": "\u2190"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#label",
+        "value": "Paper display"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#sign-text",
+          "expected": "Paper display"
+        }
+      ]
+    }
+  ]
+}

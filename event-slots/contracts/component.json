@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "component": "event-slots",
+  "baselineCommit": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "source": {
+    "entry": "index.html",
+    "script": "event-slots.js",
+    "style": "event-slots.css",
+    "art": "assets/event-slots.webp",
+    "sha256": {
+      "index.html": "e890bb3e9d0d3750be3f1e7a3736b0dc68d3422a6102b05be7007e35a46bcf9e",
+      "event-slots.js": "daf1617e267760dcd9b9e63a4a33afecafda82186acea557eab1d8217794d788",
+      "event-slots.css": "046c551651cff6e03ad0deda362bd5c7664212af21c1f513b3cbefb77e5b74d8",
+      "assets/event-slots.webp": "1c555971bbecf62e708d68ab9bd82e97bfacde6c348eeaaca59188c53aa46874"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/council-event-slots",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#name",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "name",
+        "maxlength": "45"
+      }
+    },
+    {
+      "selector": "#room",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "room"
+      }
+    },
+    {
+      "selector": "#time",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "time"
+      }
+    },
+    {
+      "selector": "#reserve",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reserve"
+      }
+    },
+    {
+      "selector": "#events",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "events",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#events",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "events",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Trim nonempty event title, room/time native options. Reject duplicate room+time, distinct room same time allowed; no duration overlap check. Entries sorted by time, equal time retains insertion order; Remove exact object, duplicate title allowed. Status may persist after remove. No actual events, booking, messages or calendars."
+}

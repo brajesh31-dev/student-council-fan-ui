@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "notebook-sort",
+  "sourceSha256": "50591426bdb94b7968d3482b60e600b515887bae856c02ee22b751193e3b5c5f",
+  "scenario": "Four fixed mock supply tuples. Sort name locale or ascending quantity; Low stock only filters strict <5. Source unchanged, no actual inventory or commerce. Checkbox and sort both native input handlers.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 SUPPLIES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#low",
+        "key": "Space"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 SUPPLIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#sort",
+        "value": "quantity"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#stock .card:first-child strong",
+          "expected": "Graph · 2"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#low",
+        "key": "Space"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 SUPPLIES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}

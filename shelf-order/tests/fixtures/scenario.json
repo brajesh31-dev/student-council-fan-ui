@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "component": "shelf-order",
+  "scenario": "Source-specific Shelf Order native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "OUT OF ORDER"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    },
+    {
+      "kind": "count",
+      "selector": "#shelf .card",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#swap"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#shelf .card:first-child",
+          "expected": "1. 100 \u00b7 Stars"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#a",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "OUT OF ORDER"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#b",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "OUT OF ORDER"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#swap"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "OUT OF ORDER"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#a",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "OUT OF ORDER"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#swap"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "SORTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "OUT OF ORDER"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+
+blank_issues_enabled: false
+contact_links:
+  - name: Private security reporting policy
+    url: https://github.com/brajesh31-dev/student-council-fan-ui/blob/main/SECURITY.md
+    about: Read responsible disclosure policy; no private exploit details publicly.
+  - name: Support and troubleshooting
+    url: https://github.com/brajesh31-dev/student-council-fan-ui/blob/main/SUPPORT.md
+    about: Check source chapter and exact delivery context.

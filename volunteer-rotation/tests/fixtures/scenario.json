@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "volunteer-rotation",
+  "sourceSha256": "3c10e4f1e63444ef084c690d8c80e176709819278a91dcc60b29a56695dabdcc",
+  "scenario": "Four fixed fictional named identities and weekday labels. Starting day selector shifts displayed day order without changing rotation offset; Rotate increments offset mod4. Reset restores offset0 and day value0. Summary rotation1–4. Held named runtime, no real people, volunteer assignment or schedule.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "ROTATION 1"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#next"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "ROTATION 2"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#day",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "ROTATION 2"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#next"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "ROTATION 3"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "ROTATION 1"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}

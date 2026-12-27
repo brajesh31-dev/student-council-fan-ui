@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "meeting-clock",
+  "sourceSha256": "b55d6d2fbb1c48b0b038f0ae48ff73544bf1fa107cd5b1a20da8c74942efde0d",
+  "scenario": "Four native ranges, sum three invented durations against model total. Result spare if total>=sum, overrun otherwise; equality zero spare. Independent controls, no actual timer, calendar or meeting coordination.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "40/45 MIN"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#total",
+        "value": "40"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "0 min spare"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "15"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "5 min overrun"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#total",
+        "value": "50"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "5 min spare"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}

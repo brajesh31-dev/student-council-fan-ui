@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "table-capacity",
+  "sourceSha256": "6a1412dd529413d0ce3679b92395f497bbc6a37dec949407a3534f0152b29f10",
+  "scenario": "Native guests/tables/seats ranges distribute fictional count sequentially: each table max seats, later tables receive remaining until empty. Missing max(0,guests−tables×seats). Not balanced allocation, actual seating, event booking or safety capacity.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#missing",
+      "expected": "2 unassigned"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#missing",
+          "expected": "0 unassigned"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#seats",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#missing",
+          "expected": "9 unassigned"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#guests",
+        "value": "8"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#missing",
+          "expected": "0 unassigned"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}

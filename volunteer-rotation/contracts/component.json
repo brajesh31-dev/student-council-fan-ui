@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "volunteer-rotation",
+  "baselineCommit": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "source": {
+    "entry": "index.html",
+    "script": "volunteer-rotation.js",
+    "style": "volunteer-rotation.css",
+    "art": "assets/volunteer-rotation.webp",
+    "sha256": {
+      "index.html": "e0f914731b238d38b69f0ff8065e3a16b95d7e02820e5b33d961487d914b4b82",
+      "volunteer-rotation.js": "3c10e4f1e63444ef084c690d8c80e176709819278a91dcc60b29a56695dabdcc",
+      "volunteer-rotation.css": "cb333354d773067aa01f639cafda1408e6597a193173fa1cd96b80c5e332c234",
+      "assets/volunteer-rotation.webp": "f97869f7298a2a69b7bacab4b79c4910a843a0897baecd0f32c283dc8658cda0"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/council-volunteer-rotation",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": null,
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": false,
+    "availability": "held source-only"
+  },
+  "controls": [
+    {
+      "selector": "#day",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "day"
+      }
+    },
+    {
+      "selector": "#next",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "next"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#duties",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "duties",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four fixed fictional named identities and weekday labels. Starting day selector shifts displayed day order without changing rotation offset; Rotate increments offset mod4. Reset restores offset0 and day value0. Summary rotation1–4. Held named runtime, no real people, volunteer assignment or schedule."
+}

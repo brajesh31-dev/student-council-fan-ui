@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "rubber-stamp",
+  "baselineCommit": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "source": {
+    "entry": "index.html",
+    "script": "rubber-stamp.js",
+    "style": "rubber-stamp.css",
+    "art": "assets/rubber-stamp.webp",
+    "sha256": {
+      "index.html": "30f155e5e1eb1c07a0f9e439115da737bf57a8bb9c733e1f0cd203c39f163cdf",
+      "rubber-stamp.js": "ef86fb5b50dde1fa4e79b408f78d5d772576a1463f0fe26be315d16c9e4e3df9",
+      "rubber-stamp.css": "9854343fcc9f4b7a6df768260dde1633027fda2dca681f7d5d328358ce4002e1",
+      "assets/rubber-stamp.webp": "3ad3277f4dd7ff9a00f8607df028136a5b147c04c4734192d78f68307e90e20d"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/council-rubber-stamp",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#label",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "label",
+        "maxlength": "20"
+      }
+    },
+    {
+      "selector": "#ink",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "ink"
+      }
+    },
+    {
+      "selector": "#rotate",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "rotate",
+        "type": "range",
+        "min": "-15",
+        "max": "15"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#stamp",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "stamp"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native literal label, ink actual hex and rotation range affect preview text/style. Reset exact label FILED, ink first option red and angle−8. Empty label allowed. Decorative stamp only, no official seal, authority, credential or export."
+}

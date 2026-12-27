@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/council-volunteer-rotation",
   "version": "0.1.0",
   "description": "Generate a rotating fictional duty schedule for four classmates without duplicate assignments on one day.",

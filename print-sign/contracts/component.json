@@ -1,0 +1,83 @@
+{
+  "component": "print-sign",
+  "baseline": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "package": "@brajesh31-dev/council-print-sign",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "label": {
+      "tag": "input",
+      "attributes": {
+        "value": "Book fair",
+        "maxlength": "40"
+      }
+    },
+    "direction": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "\u2192",
+          "label": "Right"
+        },
+        {
+          "value": "\u2190",
+          "label": "Left"
+        },
+        {
+          "value": "\u2191",
+          "label": "Ahead"
+        }
+      ]
+    },
+    "orientation": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Landscape",
+          "label": "Landscape"
+        },
+        {
+          "value": "Portrait",
+          "label": "Portrait"
+        }
+      ]
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "sign": {
+      "tag": "div",
+      "attributes": {}
+    },
+    "arrow": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "sign-text": {
+      "tag": "strong",
+      "attributes": {}
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "label": "input: mirror fictional sign text",
+    "direction": "input: selected glyph",
+    "orientation": "input: set layout attribute"
+  },
+  "runtime": "print-sign.js",
+  "illustration": "assets/print-sign.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}

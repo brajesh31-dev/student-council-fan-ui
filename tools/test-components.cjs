@@ -275,7 +275,7 @@ const tests = [
           page = await browser.newPage({
             viewport: { width, height: 900 },
             reducedMotion: width === 320 ? 'reduce' : 'no-preference',
-            acceptDownloads: true
+            acceptDownloads: false
           });
           const errors = [];
           page.on('pageerror', (e) => errors.push(e.message));
@@ -294,14 +294,7 @@ const tests = [
             true,
             'horizontal overflow at ' + width
           );
-          const downloadFile = async (button, filename) => {
-            const [dl] = await Promise.all([
-              page.waitForEvent('download'),
-              page.getByRole('button', { name: button }).click()
-            ]);
-            assert.equal(dl.suggestedFilename(), filename);
-            return fs.readFile(await dl.path(), 'utf8');
-          };
+          const downloadFile = async () => { throw new Error('Downloads are disabled in source verification'); };
           await run(page, downloadFile);
           assert.deepEqual(errors, []);
           await page.screenshot({

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "component": "committee-board",
+  "baselineCommit": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "source": {
+    "entry": "index.html",
+    "script": "committee-board.js",
+    "style": "committee-board.css",
+    "art": "assets/committee-board.webp",
+    "sha256": {
+      "index.html": "ead1203e16dffdf37653615165f377cde87b47e4c5057398ed5c4f6d46eb1391",
+      "committee-board.js": "40f925fb7e2d155348b37b157f1cd647c30176d89c943413f846b9d066f2b7f7",
+      "committee-board.css": "aa58d28f01313c17b9bcde079eb7ece154d48af8ca3b9db3c7ac4cb31d771192",
+      "assets/committee-board.webp": "6a9c37fb5783c26dcd083bb23180a72e232673109b1390170d82e5155953fac6"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/council-committee-board",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#task",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "task",
+        "maxlength": "55"
+      }
+    },
+    {
+      "selector": "#priority",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "priority"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#clear",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "clear"
+      }
+    },
+    {
+      "selector": "#board",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "board",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#board",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "board",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Initial two tasks, one Urgent and one Routine, complete flags false. Add trimmed nonempty title with priority, duplicates allowed. Render urgent before routine even when done, stable input order within priority. Mark done/Reopen toggles task; Clear finished removes completed only. Summary counts unfinished urgent, not all tasks. No real student/work records."
+}

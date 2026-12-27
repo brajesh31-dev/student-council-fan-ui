@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "bulletin-agenda",
+  "sourceSha256": "da195e01bafa9ed8c816c9358b3f93fc9ecf2f97a365ff4e1786db73662821c2",
+  "scenario": "Four fixed invented agenda cards, reorder adjacent slots; each layout/counter/reorder snapshots order, per-card mock counters and layout. Undo restores snapshot; Reset restores four initial cards/counters, clears history; selected item ID not necessarily reset. Counter per item unbounded simple local sample arithmetic, no actual voting or decision. Fixed named franchise runtime and CSS portrait sprite held source-only.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "MINUTES LIST"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#format",
+        "value": "cards"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "BULLETIN CARDS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Move Minutes down"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "BULLETIN CARDS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "BULLETIN CARDS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "MINUTES LIST"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}

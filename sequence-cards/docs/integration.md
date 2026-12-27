@@ -24,7 +24,7 @@ Only after that exact eligible artifact is visibly published and access is avail
 npm install @brajesh31-dev/council-sequence-cards@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-Conditional command, not a claim of successful registry installation. Public npm submission deferred. Preserve the existing original source and its rights notice. No registry write made here.
+Conditional command, not a claim of successful registry installation. Public npm submission deferred. Preserve the existing original source and its rights notice. No public npm submission made.
 
 ## Host-specific constraints
 

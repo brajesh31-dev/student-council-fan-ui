@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/council-event-slots",
   "version": "0.1.0",
   "description": "Reserve a fictional room and time for an event, prevent overlaps, and remove entries.",

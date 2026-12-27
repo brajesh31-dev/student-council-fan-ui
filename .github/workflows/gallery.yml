@@ -1,4 +1,4 @@
-name: Verify and deploy Even the Student Council Has Its Holes! Fan UI
+name: Verify and deploy Student Council Fan UI
 on:
   push:
     branches: [main]
@@ -7,34 +7,38 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: student-council-pages-${{ github.ref }}
+  group: council-pages-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   verify:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Install browser test runtime
+      - name: Verify source and package privacy contracts
+        run: node tools/verify-source.cjs
+      - name: Install integrity-locked browser test runtime
         run: |
-          npm install --prefix "$RUNNER_TEMP/student-council-browser" --ignore-scripts --no-audit --no-fund playwright@1.56.0
-          "$RUNNER_TEMP/student-council-browser/node_modules/.bin/playwright" install --with-deps --only-shell chromium
-      - name: Verify browser and gallery
+          npm ci --prefix tools/test-runtime --ignore-scripts --no-audit --no-fund
+          tools/test-runtime/node_modules/.bin/playwright install --only-shell chromium
+      - name: Audit integrity-locked development dependencies
+        run: npm audit --prefix tools/test-runtime --package-lock-only --ignore-scripts --audit-level=low
+      - name: Verify original browser interactions and clean illustrated package installs
         run: |
-          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/student-council-browser/node_modules/playwright"
+          export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
           node tools/verify-all.cjs
-      - name: Verify clean package installs
-        run: bash tools/verify-pack.sh
-      - name: Assemble gallery
+          bash tools/verify-pack.sh
+      - name: Assemble and verify Pages artifact with sitemap
         run: |
-          mkdir _site
-          node -e 'const fs=require("node:fs");for(const file of require("./package.json").files)fs.cpSync(file,"_site/"+file,{recursive:true})'
-      - name: Check complete gallery artifact
-        run: |
-          test "$(find _site -name index.html -type f | wc -l)" -eq 26
-          test "$(find _site -name '*.webp' -type f | wc -l)" -eq 26
+          node tools/build-pages.cjs _site
+          node tools/add-pages-seo.cjs _site
+          export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
+          mkdir _site/tools
+          cp tools/{verify-all.cjs,test-components.cjs,test-gallery.cjs} _site/tools/
+          node _site/tools/verify-all.cjs
+          rm -r _site/tools
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site

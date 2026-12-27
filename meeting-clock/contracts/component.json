@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "component": "meeting-clock",
+  "baselineCommit": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "source": {
+    "entry": "index.html",
+    "script": "meeting-clock.js",
+    "style": "meeting-clock.css",
+    "art": "assets/meeting-clock.webp",
+    "sha256": {
+      "index.html": "498a4538f7d19d3803607f459537c9ece8b6618b9ede9cb34657850a235df97b",
+      "meeting-clock.js": "b55d6d2fbb1c48b0b038f0ae48ff73544bf1fa107cd5b1a20da8c74942efde0d",
+      "meeting-clock.css": "aa58d28f01313c17b9bcde079eb7ece154d48af8ca3b9db3c7ac4cb31d771192",
+      "assets/meeting-clock.webp": "37913a646b230323b08bf664e39f5da577787767cc602f0e392548e840ba9067"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/council-meeting-clock",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#total",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "total",
+        "type": "range",
+        "min": "20",
+        "max": "90"
+      }
+    },
+    {
+      "selector": "#a",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "a",
+        "type": "range",
+        "min": "5",
+        "max": "30"
+      }
+    },
+    {
+      "selector": "#b",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "b",
+        "type": "range",
+        "min": "5",
+        "max": "45"
+      }
+    },
+    {
+      "selector": "#c",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "c",
+        "type": "range",
+        "min": "5",
+        "max": "30"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#segments",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "segments"
+      }
+    },
+    {
+      "selector": "#result",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "result",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four native ranges, sum three invented durations against model total. Result spare if total>=sum, overrun otherwise; equality zero spare. Independent controls, no actual timer, calendar or meeting coordination."
+}

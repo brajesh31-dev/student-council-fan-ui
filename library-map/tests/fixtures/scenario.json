@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "component": "library-map",
+  "scenario": "Source-specific Library Map native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#coordinate",
+      "expected": "A1 \u00b7 Fiction"
+    },
+    {
+      "kind": "count",
+      "selector": "#floor span",
+      "expected": 9
+    },
+    {
+      "kind": "count",
+      "selector": "#floor span[data-active=\"true\"]",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#section",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#coordinate",
+          "expected": "A3 \u00b7 Art"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shelf",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#coordinate",
+          "expected": "B3 \u00b7 Art"
+        },
+        {
+          "kind": "text",
+          "selector": "#floor span[data-active=\"true\"]",
+          "expected": "B3"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#section",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#coordinate",
+          "expected": "B1 \u00b7 Fiction"
+        }
+      ]
+    }
+  ]
+}

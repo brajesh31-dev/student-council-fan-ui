@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "component": "point-ledger",
+  "baselineCommit": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "source": {
+    "entry": "index.html",
+    "script": "point-ledger.js",
+    "style": "point-ledger.css",
+    "art": "assets/point-ledger.webp",
+    "sha256": {
+      "index.html": "b4a4b9c66dda1685ed53e545f7d6445ebcf03e2d4a4b087af3960fa293ccf82e",
+      "point-ledger.js": "5e9d8c4baadefa8c28a070cff02af25d86d807c555bbfd967d874fdfefb26bff",
+      "point-ledger.css": "046c551651cff6e03ad0deda362bd5c7664212af21c1f513b3cbefb77e5b74d8",
+      "assets/point-ledger.webp": "d2dde13af7d5d7eab8f161e2b15d9c9c105233fa9f38c55fb21452b9495df027"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/council-point-ledger",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#item",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "item",
+        "maxlength": "40"
+      }
+    },
+    {
+      "selector": "#amount",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "amount",
+        "type": "number",
+        "min": "1",
+        "max": "100"
+      }
+    },
+    {
+      "selector": "#spend",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "spend"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#ledger",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "ledger",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#balance",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "balance",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Fixed 100 invented points. Record requires trimmed nonempty item and integer amount1..remaining; duplicates separate, over-budget rejected. Accepted status Recorded fictionally; Undo pops last accepted and redraws, status may remain. No real finance, purchase or currency."
+}

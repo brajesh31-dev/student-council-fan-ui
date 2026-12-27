@@ -1,0 +1,64 @@
+{
+  "component": "checkout-queue",
+  "baseline": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "package": "@brajesh31-dev/council-checkout-queue",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "book": {
+      "tag": "input",
+      "attributes": {
+        "value": "Garden Notes",
+        "maxlength": "45"
+      }
+    },
+    "add": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "process": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "queue": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "last": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "book": "read trimmed toy title on Join",
+    "add": "click: append nonempty text",
+    "process": "click: process first waiting",
+    "undo": "click: restore latest processed to front"
+  },
+  "runtime": "checkout-queue.js",
+  "illustration": "assets/checkout-queue.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}

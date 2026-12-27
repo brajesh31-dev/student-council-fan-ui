@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "component": "notebook-sort",
+  "baselineCommit": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "source": {
+    "entry": "index.html",
+    "script": "notebook-sort.js",
+    "style": "notebook-sort.css",
+    "art": "assets/notebook-sort.webp",
+    "sha256": {
+      "index.html": "09655888eb64052b42ac229657e0e70f30a1cd0f4d279fe8c2359cb1f6b01108",
+      "notebook-sort.js": "50591426bdb94b7968d3482b60e600b515887bae856c02ee22b751193e3b5c5f",
+      "notebook-sort.css": "046c551651cff6e03ad0deda362bd5c7664212af21c1f513b3cbefb77e5b74d8",
+      "assets/notebook-sort.webp": "57f0fb9bf26c6c4520213ecd578c7f8b7523dd93d75f43dc1c3410556c110b81"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/council-notebook-sort",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#sort",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "sort"
+      }
+    },
+    {
+      "selector": "#low",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "low",
+        "type": "checkbox"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#stock",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "stock",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four fixed mock supply tuples. Sort name locale or ascending quantity; Low stock only filters strict <5. Source unchanged, no actual inventory or commerce. Checkbox and sort both native input handlers."
+}

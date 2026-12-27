@@ -1,0 +1,45 @@
+{
+  "component": "pair-papers",
+  "baseline": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "package": "@brajesh31-dev/council-pair-papers",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "hide": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "pairs": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "hide": "click: clear temporary reveal list",
+    "reset": "click: clear shown and done arrays"
+  },
+  "runtime": "pair-papers.js",
+  "illustration": "assets/pair-papers.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}

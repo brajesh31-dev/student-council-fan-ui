@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "component": "pair-papers",
+  "scenario": "Source-specific Pair Papers native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/4 PAIRS"
+    },
+    {
+      "kind": "count",
+      "selector": "#pairs button",
+      "expected": 8
+    },
+    {
+      "kind": "disabled",
+      "selector": "#hide",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#pairs button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#hide",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#pairs button:nth-child(6)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 PAIRS"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#hide",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#pairs button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#hide",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#pairs button:nth-child(3)"
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#pairs button:disabled",
+          "expected": 8
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#hide"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 PAIRS"
+        },
+        {
+          "kind": "count",
+          "selector": "#pairs button:disabled",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/4 PAIRS"
+        },
+        {
+          "kind": "count",
+          "selector": "#pairs button:disabled",
+          "expected": 0
+        }
+      ]
+    }
+  ]
+}

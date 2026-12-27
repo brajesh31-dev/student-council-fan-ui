@@ -1,0 +1,62 @@
+{
+  "component": "desk-layout",
+  "baseline": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "package": "@brajesh31-dev/council-desk-layout",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "rows": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "2",
+        "max": "5",
+        "value": "3"
+      }
+    },
+    "cols": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "2",
+        "max": "5",
+        "value": "4"
+      }
+    },
+    "aisle": {
+      "tag": "input",
+      "attributes": {
+        "type": "checkbox"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "desks": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "rows": "input: toy grid height",
+    "cols": "input: toy grid width",
+    "aisle": "input: blank column toggle"
+  },
+  "runtime": "desk-layout.js",
+  "illustration": "assets/desk-layout.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}

@@ -1,0 +1,45 @@
+{
+  "component": "sequence-cards",
+  "baseline": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "package": "@brajesh31-dev/council-sequence-cards",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "check": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "sequence": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "check": "click: compare toy sequence",
+    "reset": "click: fixed sample plus blank verdict"
+  },
+  "runtime": "sequence-cards.js",
+  "illustration": "assets/sequence-cards.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}

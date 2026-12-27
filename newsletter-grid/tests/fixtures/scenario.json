@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "component": "newsletter-grid",
+  "sourceSha256": "02d23892a502c2e579e54df0f5d29e472b9473b02aceb12085ebc89551202001",
+  "scenario": "Three fixed section titles, column choice changes CSS grid width, not contents. Move selected to front, unique array preserved; no-op already first. Cards COL ordinal means sequence position, not CSS column index. There is no reset except reload, no actual newsletter publication or message.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "2 COLUMNS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#section",
+        "value": "Library"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 COLUMNS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#move"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#newsletter .card:first-child h3",
+          "expected": "Library"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#columns",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 COLUMNS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#move"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#newsletter .card:first-child h3",
+          "expected": "Library"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}

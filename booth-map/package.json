@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/council-booth-map",
   "version": "0.1.0",
   "description": "Assign a fictional festival booth to one of six map squares, reject duplicate booth placement and clear any square.",

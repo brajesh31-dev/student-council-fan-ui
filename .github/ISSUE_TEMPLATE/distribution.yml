@@ -1,0 +1,28 @@
+
+name: Archive or installed runtime defect
+description: Report exact candidate package or local install issue.
+title: "[Distribution]: "
+body:
+  - type: input
+    id: identity
+    attributes:
+      label: Scope, name, version, source SHA and archive digest
+      description: Actual local or verified registry artifact, single or umbrella.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Installed path and synthetic reproduction
+      description: Actual JS/CSS response paths and byte evidence, consumer markup and native state.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Evidence boundary
+      options:
+        - label: No personal data, secrets, protected artwork or named source values supplied.
+          required: true
+        - label: Offline preparation distinguished from verified registry availability.
+          required: true

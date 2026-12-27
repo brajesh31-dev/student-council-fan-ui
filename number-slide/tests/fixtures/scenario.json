@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "component": "number-slide",
+  "scenario": "Source-specific Number Slide native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "IN PROGRESS"
+    },
+    {
+      "kind": "text",
+      "selector": "#moves",
+      "expected": "0 moves"
+    },
+    {
+      "kind": "count",
+      "selector": "#tiles button",
+      "expected": 9
+    },
+    {
+      "kind": "disabled",
+      "selector": "#tiles button:first-child",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#tiles button:last-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "SOLVED"
+        },
+        {
+          "kind": "text",
+          "selector": "#moves",
+          "expected": "1 moves"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#tiles button:nth-child(8)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "IN PROGRESS"
+        },
+        {
+          "kind": "text",
+          "selector": "#moves",
+          "expected": "2 moves"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "IN PROGRESS"
+        },
+        {
+          "kind": "text",
+          "selector": "#moves",
+          "expected": "0 moves"
+        }
+      ]
+    }
+  ]
+}

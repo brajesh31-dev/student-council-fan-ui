@@ -1,0 +1,45 @@
+{
+  "component": "color-cross",
+  "baseline": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "package": "@brajesh31-dev/council-color-cross",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "cross": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "undo": "click: restore earlier binary array",
+    "reset": "click: restore fixed start/history"
+  },
+  "runtime": "color-cross.js",
+  "illustration": "assets/color-cross.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}

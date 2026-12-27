@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "component": "booth-map",
+  "baselineCommit": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "source": {
+    "entry": "index.html",
+    "script": "booth-map.js",
+    "style": "booth-map.css",
+    "art": "assets/booth-map.webp",
+    "sha256": {
+      "index.html": "31626fd4b50829900a53f02061fc3630a92380acbbd000e1fe7bbf5bbb8e79de",
+      "booth-map.js": "831ba27a68adc80cb21ed1bb57996aaf00e9ec6ff465f65fcc01b88a047d5772",
+      "booth-map.css": "259c673307cee5d14f7f72adae1a6ca587ce794257677217202861c8e03c7bc4",
+      "assets/booth-map.webp": "eec25cf3751de854e474a6f66c13e6253bcdebb47997cd9ef28dfb32526603f4"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/council-booth-map",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#booth",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "booth"
+      }
+    },
+    {
+      "selector": "#booths",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "booths",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#booths",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "booths",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Six fictional square slots. Click empty places selected unique booth label if nowhere else; duplicate rejected; click occupied clears irrespective of current selection. Reset clears, prior error status may remain. No actual market booth, space allocation or route."
+}

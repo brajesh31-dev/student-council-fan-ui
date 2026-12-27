@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "component": "notice-proof",
+  "baselineCommit": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "source": {
+    "entry": "index.html",
+    "script": "notice-proof.js",
+    "style": "notice-proof.css",
+    "art": "assets/notice-proof.webp",
+    "sha256": {
+      "index.html": "af3c9c5d512d646bc6e2cf4eea8c5300deeac331f39fed1425a47efa7211002c",
+      "notice-proof.js": "ba9301a5171ef7fd8345e498c337d51e83359d3f6009cb9794d8363081bfb3c6",
+      "notice-proof.css": "17db99f6980010755158aeddbf703dafd4a4793a9f1ce5fa4629b022c6f64f90",
+      "assets/notice-proof.webp": "e8903c72e7f0f9aa7d5ea8882b145e944d15c9246d44bf7c6995c76536fe2a9a"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/council-notice-proof",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#title",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "title",
+        "maxlength": "80"
+      }
+    },
+    {
+      "selector": "#text",
+      "domType": "HTMLTextAreaElement",
+      "markupAttributes": {
+        "id": "text",
+        "maxlength": "300"
+      }
+    },
+    {
+      "selector": "#limit",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "limit",
+        "type": "range",
+        "min": "20",
+        "max": "200"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#headline",
+      "domType": "HTMLHeadingElement",
+      "markupAttributes": {
+        "id": "headline"
+      }
+    },
+    {
+      "selector": "#copy",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "copy"
+      }
+    },
+    {
+      "selector": "#metrics",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "metrics",
+        "class": "row"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Title trimmed or Untitled; body mirrored raw literal text. Metrics uses raw length only when body trimmed nonempty, otherwise zero words and zero chars even if spaces. Summary title missing first, otherwise raw body.length>limit over, else READY; empty body can be READY. No publishing/communications or student records."
+}

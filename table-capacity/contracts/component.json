@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "component": "table-capacity",
+  "baselineCommit": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "source": {
+    "entry": "index.html",
+    "script": "table-capacity.js",
+    "style": "table-capacity.css",
+    "art": "assets/table-capacity.webp",
+    "sha256": {
+      "index.html": "b48aafb12c7acd9e55267fef8d41367a417b6807227a8ab465edf703277f486e",
+      "table-capacity.js": "6a1412dd529413d0ce3679b92395f497bbc6a37dec949407a3534f0152b29f10",
+      "table-capacity.css": "aa58d28f01313c17b9bcde079eb7ece154d48af8ca3b9db3c7ac4cb31d771192",
+      "assets/table-capacity.webp": "e1cbef0d5940e7e3bfcc085561fae5a020fe29ff440e47c424514c44f29aab74"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/council-table-capacity",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#guests",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "guests",
+        "type": "range",
+        "min": "1",
+        "max": "40"
+      }
+    },
+    {
+      "selector": "#count",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "count",
+        "type": "range",
+        "min": "1",
+        "max": "6"
+      }
+    },
+    {
+      "selector": "#seats",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "seats",
+        "type": "range",
+        "min": "2",
+        "max": "8"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#tables",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tables",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#missing",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "missing",
+        "class": "display"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native guests/tables/seats ranges distribute fictional count sequentially: each table max seats, later tables receive remaining until empty. Missing max(0,guests−tables×seats). Not balanced allocation, actual seating, event booking or safety capacity."
+}

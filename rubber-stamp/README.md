@@ -29,7 +29,7 @@ Open [index.html](index.html) or serve authorized source. Deferred [classic scri
 
 ## Distribution and rights
 
-Proposed strict v0.1.0 exact original JS/CSS with license/metadata only. Excludes HTML, art, neutral substitutes, source-only types, examples, fixtures and media. Compatible authorized host markup required; actual publication pending, public npm deferred.
+Verified GitHub strict v0.1.0 exact original JS/CSS with license/metadata only. Excludes HTML, art, neutral substitutes, source-only types, examples, fixtures and media. Compatible authorized host markup required; GitHub version and named prerelease separately verified; public npm deferred.
 
 Only after verified actual publication, visibility and authentication:
 
@@ -38,3 +38,7 @@ npm install @brajesh31-dev/council-rubber-stamp@0.1.0 --registry=https://npm.pkg
 ```
 
 Original generated fan-inspired illustration; unofficial project not endorsed by rights holders. MIT covers original software, not anime IP or separate artwork. [LICENSE](LICENSE) · [repository README](../README.md). Fictional benign paper/office demonstration only.
+
+### Versioned release download
+
+[Download the exact original-code archive](https://github.com/brajesh31-dev/student-council-fan-ui/releases/download/rubber-stamp-v0.1.0/brajesh31-dev-council-rubber-stamp-0.1.0.tgz). Verify its SHA-256 against the [verified inventory](../docs/STAGING-GITHUB.md), then install the local archive with scripts disabled. GitHub Packages registry installation may require authentication; release downloads are a separate public route. Public npm remains unsubmitted.

@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/council-notebook-sort",
   "version": "0.1.0",
   "description": "Sort fictional notebook supplies by quantity or name and filter low stock.",

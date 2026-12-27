@@ -1,5 +1,23 @@
 # Library Map
 
+![Original fan-inspired decorative folio illustration](assets/library-map.webp)
+
 Choose a fictional shelf location and display its highlighted zone and row coordinate on a floor plan.
 
-Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional school administration only.
+[Usage](docs/usage.md) · [Native API](API.md) · [State and data](docs/data-contract.md) · [Accessibility](docs/accessibility.md) · [Integration](docs/integration.md) · [Design tokens](docs/design-tokens.md) · [Troubleshooting](docs/troubleshooting.md)
+
+## Implemented model
+
+Two native options store indices0–2: fictional section column and shelf row. Render fixed nine labelled spans A1…C3, active data attribute for selected index. Text coordinate label and selected section. This is a toy schematic of local squares only, not actual library, floor plan, navigation, location, targeting or routing.
+
+## Worked interaction
+
+Default A1 · Fiction. Select section value2 →A3 · Art. Select shelf value1 →B3 · Art, exactly one active square. Return section0 →B1 · Fiction. No real location or directions.
+
+## Integration and rights
+
+Serve the [standalone page](index.html) with the exact [script](library-map.js), [stylesheet](library-map.css) and its source illustration path. This is a fictional independent school stationery and decorative model interface, not an official product, real service, scientific calibration, weather forecast or navigation tool. Original software and illustration rights remain distinct. No personal data, network requests or durable storage are required for the original interaction. The module is a browser IIFE with document-wide selectors; no exported class, mount API, custom event or event.detail contract exists. MIT is for original code only ([LICENSE](LICENSE)). Source version and reserved package identity: `@brajesh31-dev/council-library-map@0.1.0`. A separately reviewed code-only v0.1.0 candidate preserves original JS/CSS; the illustrated HTML, artwork, neutral SVG and source documentation/examples are excluded. New type-only selector documentation is not automatically shipped. Public npm submission remains deferred; no publication asserted.
+
+## Verification
+
+[Native contract](contracts/component.json), [type-only selectors](types/component.d.ts), [source-derived scenario](tests/fixtures/scenario.json) and [static test](tests/contract.test.cjs) accompany the original runtime. Static syntax and contract checks are not proof of browser behavior, contrast, accessibility or deployed status. The fixture describes expected actual native actions; browser installation/interaction checks are independent. No original source, artwork or export changed.

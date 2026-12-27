@@ -1,6 +1,6 @@
-# Strict candidate verification
+# Strict code-only verification and release
 
-Baseline 9015ae34cfa1eb1693ed14deaae440d4ccd7edf9:25 source controls/26 existing images, no new registry/release availability claim. Preserve original illustrated source and private guards with identity/version retained. Proposed v0.1.0 23 generic exact JS/CSS plus umbrella, approved code docs/license/metadata; Bulletin Agenda held named JS/fixed artwork, Volunteer Rotation named JS. No HTML/art/neutral replacement/examples/new declarations/media/tooling/dependencies. Three forms24 each,72 variants once built/verified (48 offline npm forms).
+Baseline 9015ae34cfa1eb1693ed14deaae440d4ccd7edf9:25 source controls/26 existing images, no prior published release at audited baseline. Preserve original illustrated source and private guards with identity/version retained. Verified GitHub v0.1.0 23 generic exact JS/CSS plus umbrella, approved code docs/license/metadata; Bulletin Agenda held named JS/fixed artwork, Volunteer Rotation named JS. No HTML/art/neutral replacement/examples/new declarations/media/tooling/dependencies. Three forms24 each,72 verified offline variants (48 offline npm forms).
 
 1. Record exact SHA, original code/art inventory and held identities/right scope.
 2. Record source model/fixture/browser, locked development tools, documentation, security/advisory actual pass/fail/blockers. No fabricated pass; native suite and print emulation separate from actual print, not performed here.
@@ -10,3 +10,7 @@ Baseline 9015ae34cfa1eb1693ed14deaae440d4ccd7edf9:25 source controls/26 existing
 6. Public npm staging deferred; local archive not actual availability. Report verified output and blockers, separate all gates.
 
 [Packages](PACKAGES.md), [Testing](TESTING.md), [Security](../SECURITY.md), [Notice](../NOTICE.md).
+
+## Completed publication
+
+The [release workflow](https://github.com/brajesh31-dev/student-council-fan-ui/actions/runs/52170245212) completed all 25 jobs for exact source commit `d9eab6f038a839af81c1911c267c8b2b68bf3cf8`. 24 public GitHub package versions and named prereleases (23 controls plus umbrella) with 72 matching release attachments; 48 npm scope-specific archives are prepared offline, not submitted. See [inventory](STAGING-INVENTORY.md).

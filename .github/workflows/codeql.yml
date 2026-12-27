@@ -9,6 +9,9 @@ on:
     - cron: '37 4 * * 2'
 
 permissions: {}
+concurrency:
+  group: council-codeql-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   analyze:
@@ -21,7 +24,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        language: [javascript-typescript, actions]
+        language: [javascript-typescript, actions, python]
     env:
       # Full extraction avoids the observed failed overlay-base extraction.
       CODEQL_OVERLAY_DATABASE_MODE: none

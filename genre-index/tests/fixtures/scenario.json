@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "component": "genre-index",
+  "scenario": "Source-specific Genre Index native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "5 MATCHES"
+    },
+    {
+      "kind": "count",
+      "selector": "#index .card",
+      "expected": 5
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#genre",
+        "value": "Art"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 MATCHES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#query",
+        "value": "paper"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 MATCHES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#genre",
+        "value": "Science"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 MATCHES"
+        },
+        {
+          "kind": "count",
+          "selector": "#index .card",
+          "expected": 0
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#query",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 MATCHES"
+        }
+      ]
+    }
+  ]
+}

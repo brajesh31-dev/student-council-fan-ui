@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "component": "booth-map",
+  "sourceSha256": "831ba27a68adc80cb21ed1bb57996aaf00e9ec6ff465f65fcc01b88a047d5772",
+  "scenario": "Six fictional square slots. Click empty places selected unique booth label if nowhere else; duplicate rejected; click occupied clears irrespective of current selection. Reset clears, prior error status may remain. No actual market booth, space allocation or route.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/6 SPACES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Square 1: Empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 SPACES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Square 2: Empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Booth already placed"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#booth",
+        "value": "Art"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 SPACES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Square 2: Empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/6 SPACES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Square 1: Books"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 SPACES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/6 SPACES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}

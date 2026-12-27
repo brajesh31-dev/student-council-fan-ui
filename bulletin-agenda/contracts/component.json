@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "component": "bulletin-agenda",
+  "baselineCommit": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "source": {
+    "entry": "index.html",
+    "script": "bulletin-agenda.js",
+    "style": "bulletin-agenda.css",
+    "art": "assets/bulletin-agenda.webp",
+    "sha256": {
+      "index.html": "84be85cf7ff64c662f1f477c8d91ec46d44e703c7fc91cc340e5aab7b24fa45b",
+      "bulletin-agenda.js": "da195e01bafa9ed8c816c9358b3f93fc9ecf2f97a365ff4e1786db73662821c2",
+      "bulletin-agenda.css": "626503f96c4574d9483c8847269fc988fde66b7fcd27f4edcf0d688f8e4282ca",
+      "assets/bulletin-agenda.webp": "691d5d9f00fb8cd7eb539d2afa802bd1cc0f9aeec426c775eec8476a3aa90f40"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/council-bulletin-agenda",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": null,
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": false,
+    "availability": "held source-only"
+  },
+  "controls": [
+    {
+      "selector": "#format",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "format"
+      }
+    },
+    {
+      "selector": "#item",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "item"
+      }
+    },
+    {
+      "selector": "#yes",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "yes"
+      }
+    },
+    {
+      "selector": "#no",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "no"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    },
+    {
+      "selector": "#agenda",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "agenda",
+        "class": "agenda"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#agenda",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "agenda",
+        "class": "agenda"
+      }
+    },
+    {
+      "selector": "#votes",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "class": "paper",
+        "id": "votes"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four fixed invented agenda cards, reorder adjacent slots; each layout/counter/reorder snapshots order, per-card mock counters and layout. Undo restores snapshot; Reset restores four initial cards/counters, clears history; selected item ID not necessarily reset. Counter per item unbounded simple local sample arithmetic, no actual voting or decision. Fixed named franchise runtime and CSS portrait sprite held source-only."
+}

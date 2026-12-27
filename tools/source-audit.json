@@ -1,0 +1,1198 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "repo": "brajesh31-dev/student-council-fan-ui",
+  "version": "0.1.0",
+  "licenseSha256": "1b7d3cb5d18308a8ae46d900b7e6716155aeddd1b9dc0071d11266ff4cf537cc",
+  "umbrellaBaseName": "student-council-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "bulletin-agenda",
+      "reasons": [
+        "CSS references excluded artwork assets/bulletin-agenda.webp and JS hardcodes named franchise characters. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "bulletin-agenda/bulletin-agenda.js": "da195e01bafa9ed8c816c9358b3f93fc9ecf2f97a365ff4e1786db73662821c2",
+        "bulletin-agenda/bulletin-agenda.css": "626503f96c4574d9483c8847269fc988fde66b7fcd27f4edcf0d688f8e4282ca"
+      }
+    },
+    {
+      "slug": "volunteer-rotation",
+      "reasons": [
+        "JS hardcodes named franchise characters. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "volunteer-rotation/volunteer-rotation.js": "3c10e4f1e63444ef084c690d8c80e176709819278a91dcc60b29a56695dabdcc",
+        "volunteer-rotation/volunteer-rotation.css": "cb333354d773067aa01f639cafda1408e6597a193173fa1cd96b80c5e332c234"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "booth-map",
+      "baseName": "council-booth-map",
+      "description": "Assign a fictional festival booth to one of six map squares, reject duplicate booth placement and clear any square.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "booths",
+          "element": "div"
+        },
+        {
+          "id": "booth",
+          "element": "select",
+          "options": [
+            {
+              "value": "Books"
+            },
+            {
+              "value": "Art"
+            },
+            {
+              "value": "Games"
+            },
+            {
+              "value": "Crafts"
+            }
+          ]
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "booth-map/booth-map.js": "831ba27a68adc80cb21ed1bb57996aaf00e9ec6ff465f65fcc01b88a047d5772",
+        "booth-map/booth-map.css": "259c673307cee5d14f7f72adae1a6ca587ce794257677217202861c8e03c7bc4"
+      }
+    },
+    {
+      "slug": "checkout-queue",
+      "baseName": "council-checkout-queue",
+      "description": "Process fictional library return cards in first-in first-out order, add requests and undo the latest processed item.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "queue",
+          "element": "div"
+        },
+        {
+          "id": "last",
+          "element": "div"
+        },
+        {
+          "id": "book",
+          "element": "input",
+          "value": "Garden Notes",
+          "maxlength": "45"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "process",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "checkout-queue/checkout-queue.js": "a150ffb02940ef0c46e47c0ad514b8ef46695fa9aba8988723d1770c11168641",
+        "checkout-queue/checkout-queue.css": "aa58d28f01313c17b9bcde079eb7ece154d48af8ca3b9db3c7ac4cb31d771192"
+      }
+    },
+    {
+      "slug": "color-cross",
+      "baseName": "council-color-cross",
+      "description": "Toggle a tile and its orthogonal neighbors in a deterministic color puzzle; undo individual moves.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "cross",
+          "element": "div"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "color-cross/color-cross.js": "96106d42fdaeb2771693523cd9b14612c5e821b5e58c4f1cccb704a844e6cf92",
+        "color-cross/color-cross.css": "706e356ad80516bb4f23387b8c742d0aa85a9f346e452b814369b18d1df2aa3e"
+      }
+    },
+    {
+      "slug": "committee-board",
+      "baseName": "council-committee-board",
+      "description": "Allocate fictional committee tasks by urgency and mark them done; show remaining priorities.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "board",
+          "element": "div"
+        },
+        {
+          "id": "task",
+          "element": "input",
+          "value": "File library notice",
+          "maxlength": "55"
+        },
+        {
+          "id": "priority",
+          "element": "select",
+          "options": [
+            {
+              "value": "Routine"
+            },
+            {
+              "value": "Urgent"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "committee-board/committee-board.js": "40f925fb7e2d155348b37b157f1cd647c30176d89c943413f846b9d066f2b7f7",
+        "committee-board/committee-board.css": "aa58d28f01313c17b9bcde079eb7ece154d48af8ca3b9db3c7ac4cb31d771192"
+      }
+    },
+    {
+      "slug": "desk-layout",
+      "baseName": "council-desk-layout",
+      "description": "Adjust a schematic fictional classroom desk arrangement and count empty positions using row, column and aisle toggles.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "desks",
+          "element": "div"
+        },
+        {
+          "id": "rows",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "2",
+          "max": "5"
+        },
+        {
+          "id": "cols",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "2",
+          "max": "5"
+        },
+        {
+          "id": "aisle",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "desk-layout/desk-layout.js": "a3029ee5d2ca0cae316dad83766c7d29b8a199a8dc461f494c2172c1f6ae7aac",
+        "desk-layout/desk-layout.css": "14daacdb46ee5f9584a2adc0ec8ae7223d2b9788fb75d95f9c4699ae1587eda4"
+      }
+    },
+    {
+      "slug": "equipment-list",
+      "baseName": "council-equipment-list",
+      "description": "Check fictional equipment quantities against requested quantities, calculate deficits and mark fulfilled.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "equipment",
+          "element": "div"
+        },
+        {
+          "id": "shortage",
+          "element": "p"
+        },
+        {
+          "id": "item",
+          "element": "select",
+          "options": [
+            {
+              "value": "Clipboards"
+            },
+            {
+              "value": "Markers"
+            },
+            {
+              "value": "Folders"
+            }
+          ]
+        },
+        {
+          "id": "received",
+          "element": "input",
+          "type": "number",
+          "value": "4",
+          "min": "0",
+          "max": "30"
+        },
+        {
+          "id": "apply",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "equipment-list/equipment-list.js": "62b7b8fe6b1712b4931f43f064752196090e48ae0cc3b27e1db8a86d187ce6cd",
+        "equipment-list/equipment-list.css": "aa58d28f01313c17b9bcde079eb7ece154d48af8ca3b9db3c7ac4cb31d771192"
+      }
+    },
+    {
+      "slug": "event-slots",
+      "baseName": "council-event-slots",
+      "description": "Reserve a fictional room and time for an event, prevent overlaps, and remove entries.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "events",
+          "element": "div"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Book exchange",
+          "maxlength": "45"
+        },
+        {
+          "id": "room",
+          "element": "select",
+          "options": [
+            {
+              "value": "Hall"
+            },
+            {
+              "value": "Library"
+            }
+          ]
+        },
+        {
+          "id": "time",
+          "element": "select",
+          "options": [
+            {
+              "value": "09:00"
+            },
+            {
+              "value": "10:00"
+            },
+            {
+              "value": "11:00"
+            }
+          ]
+        },
+        {
+          "id": "reserve",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "event-slots/event-slots.js": "daf1617e267760dcd9b9e63a4a33afecafda82186acea557eab1d8217794d788",
+        "event-slots/event-slots.css": "046c551651cff6e03ad0deda362bd5c7664212af21c1f513b3cbefb77e5b74d8"
+      }
+    },
+    {
+      "slug": "genre-index",
+      "baseName": "council-genre-index",
+      "description": "Search the fictional school library by title and genre, with a count of matching books.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "index",
+          "element": "div"
+        },
+        {
+          "id": "query",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "genre",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Art"
+            },
+            {
+              "value": "Science"
+            },
+            {
+              "value": "Stories"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "genre-index/genre-index.js": "4a9ddc8c985a279480c7119312458789041353c425ecc57afc5fcbdeeabdec09",
+        "genre-index/genre-index.css": "046c551651cff6e03ad0deda362bd5c7664212af21c1f513b3cbefb77e5b74d8"
+      }
+    },
+    {
+      "slug": "library-map",
+      "baseName": "council-library-map",
+      "description": "Choose a fictional shelf location and display its highlighted zone and row coordinate on a floor plan.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "floor",
+          "element": "div"
+        },
+        {
+          "id": "coordinate",
+          "element": "p"
+        },
+        {
+          "id": "section",
+          "element": "select",
+          "options": [
+            {
+              "value": "0",
+              "label": "Fiction"
+            },
+            {
+              "value": "1",
+              "label": "Science"
+            },
+            {
+              "value": "2",
+              "label": "Art"
+            }
+          ],
+          "optionDomainNote": "The script reads selected option text; keep label/value pair."
+        },
+        {
+          "id": "shelf",
+          "element": "select",
+          "options": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "library-map/library-map.js": "94dc1af826f23a7b3915cb84e4a841cb081de2c737ec3b23bf434ff16ca1b46c",
+        "library-map/library-map.css": "35c907b850eaf5fd9525cc43ec56ed95395a6046ca158c012db9111ab8c7e55f"
+      }
+    },
+    {
+      "slug": "meeting-clock",
+      "baseName": "council-meeting-clock",
+      "description": "Allocate fictional meeting minutes to discussion categories and show spare time or overrun.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "segments",
+          "element": "div"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "total",
+          "element": "input",
+          "type": "range",
+          "value": "45",
+          "min": "20",
+          "max": "90"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "range",
+          "value": "10",
+          "min": "5",
+          "max": "30"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "range",
+          "value": "20",
+          "min": "5",
+          "max": "45"
+        },
+        {
+          "id": "c",
+          "element": "input",
+          "type": "range",
+          "value": "10",
+          "min": "5",
+          "max": "30"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "meeting-clock/meeting-clock.js": "b55d6d2fbb1c48b0b038f0ae48ff73544bf1fa107cd5b1a20da8c74942efde0d",
+        "meeting-clock/meeting-clock.css": "aa58d28f01313c17b9bcde079eb7ece154d48af8ca3b9db3c7ac4cb31d771192"
+      }
+    },
+    {
+      "slug": "newsletter-grid",
+      "baseName": "council-newsletter-grid",
+      "description": "Arrange a fictional newsletter into one, two or three columns and reorder each section.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "newsletter",
+          "element": "div"
+        },
+        {
+          "id": "columns",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "selected": true,
+              "value": "2"
+            },
+            {
+              "value": "3"
+            }
+          ]
+        },
+        {
+          "id": "section",
+          "element": "select",
+          "options": [
+            {
+              "value": "Welcome"
+            },
+            {
+              "value": "Events"
+            },
+            {
+              "value": "Library"
+            }
+          ]
+        },
+        {
+          "id": "move",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "newsletter-grid/newsletter-grid.js": "02d23892a502c2e579e54df0f5d29e472b9473b02aceb12085ebc89551202001",
+        "newsletter-grid/newsletter-grid.css": "c62673905a7f781247f2ffb2a1ea867894fea7fbcdea3d097325b2b08171b9f8"
+      }
+    },
+    {
+      "slug": "notebook-sort",
+      "baseName": "council-notebook-sort",
+      "description": "Sort fictional notebook supplies by quantity or name and filter low stock.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "stock",
+          "element": "div"
+        },
+        {
+          "id": "sort",
+          "element": "select",
+          "options": [
+            {
+              "value": "name"
+            },
+            {
+              "value": "quantity"
+            }
+          ]
+        },
+        {
+          "id": "low",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "notebook-sort/notebook-sort.js": "50591426bdb94b7968d3482b60e600b515887bae856c02ee22b751193e3b5c5f",
+        "notebook-sort/notebook-sort.css": "046c551651cff6e03ad0deda362bd5c7664212af21c1f513b3cbefb77e5b74d8"
+      }
+    },
+    {
+      "slug": "notice-proof",
+      "baseName": "council-notice-proof",
+      "description": "Compose a fictional notice, count words and characters and flag empty title or text over a chosen limit.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "notice",
+          "element": "div"
+        },
+        {
+          "id": "headline",
+          "element": "h2"
+        },
+        {
+          "id": "copy",
+          "element": "p"
+        },
+        {
+          "id": "metrics",
+          "element": "div"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Library day",
+          "maxlength": "80"
+        },
+        {
+          "id": "text",
+          "element": "textarea",
+          "maxlength": "300",
+          "value": "Bring a book to the library."
+        },
+        {
+          "id": "limit",
+          "element": "input",
+          "type": "range",
+          "value": "80",
+          "min": "20",
+          "max": "200"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "notice-proof/notice-proof.js": "ba9301a5171ef7fd8345e498c337d51e83359d3f6009cb9794d8363081bfb3c6",
+        "notice-proof/notice-proof.css": "17db99f6980010755158aeddbf703dafd4a4793a9f1ce5fa4629b022c6f64f90"
+      }
+    },
+    {
+      "slug": "number-slide",
+      "baseName": "council-number-slide",
+      "description": "Slide adjacent numbers into an empty slot to solve a deterministic 3-by-3 puzzle; count moves and reset.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tiles",
+          "element": "div"
+        },
+        {
+          "id": "moves",
+          "element": "p"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "number-slide/number-slide.js": "d37406bade9c05bc0892e3a1a82f3783ba74cde67bef77105afa85f46cd63277",
+        "number-slide/number-slide.css": "38788ea38e02d5b660259203eaea21759d8e46713df69f083bd261f48c8e765c"
+      }
+    },
+    {
+      "slug": "pair-papers",
+      "baseName": "council-pair-papers",
+      "description": "Find matching pairs of printed stationery symbols, hide unmatched cards and track the matched total.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "pairs",
+          "element": "div"
+        },
+        {
+          "id": "hide",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "pair-papers/pair-papers.js": "853cb6b2907063d1f8cc851d83164081696ca55563c5c07e58e7c8fc2516a8a1",
+        "pair-papers/pair-papers.css": "05185dc318ce53c4ce5c39473ef4e24527100362ab92783dd3f447a797365b08"
+      }
+    },
+    {
+      "slug": "paper-estimator",
+      "baseName": "council-paper-estimator",
+      "description": "Calculate required sheets, leftovers and bundles from print count and copies per sheet.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "stack",
+          "element": "div"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "copies",
+          "element": "input",
+          "type": "number",
+          "value": "51",
+          "min": "1",
+          "max": "1000"
+        },
+        {
+          "id": "per",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "4"
+            }
+          ]
+        },
+        {
+          "id": "bundle",
+          "element": "input",
+          "type": "number",
+          "value": "20",
+          "min": "1",
+          "max": "200"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-estimator/paper-estimator.js": "24991c513ae496f5e986a07b25f319025b07413dda9c65e7f5980e42fdaeb125",
+        "paper-estimator/paper-estimator.css": "e529ce447dad8e4c46d5f1e7173e340c2af1aef010cefb8c9bd8b415598eb4f1"
+      }
+    },
+    {
+      "slug": "point-ledger",
+      "baseName": "council-point-ledger",
+      "description": "Track a fictional 100-point stationery budget, reject spending above balance and reverse a transaction.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "balance",
+          "element": "p"
+        },
+        {
+          "id": "ledger",
+          "element": "div"
+        },
+        {
+          "id": "item",
+          "element": "input",
+          "value": "Poster paper",
+          "maxlength": "40"
+        },
+        {
+          "id": "amount",
+          "element": "input",
+          "type": "number",
+          "value": "15",
+          "min": "1",
+          "max": "100"
+        },
+        {
+          "id": "spend",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "point-ledger/point-ledger.js": "5e9d8c4baadefa8c28a070cff02af25d86d807c555bbfd967d874fdfefb26bff",
+        "point-ledger/point-ledger.css": "046c551651cff6e03ad0deda362bd5c7664212af21c1f513b3cbefb77e5b74d8"
+      }
+    },
+    {
+      "slug": "print-sign",
+      "baseName": "council-print-sign",
+      "description": "Create a printable fictional event sign with a directional arrow and orientation preview.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sign",
+          "element": "div"
+        },
+        {
+          "id": "arrow",
+          "element": "span"
+        },
+        {
+          "id": "sign-text",
+          "element": "strong"
+        },
+        {
+          "id": "label",
+          "element": "input",
+          "value": "Book fair",
+          "maxlength": "40"
+        },
+        {
+          "id": "direction",
+          "element": "select",
+          "options": [
+            {
+              "value": "→"
+            },
+            {
+              "value": "←"
+            },
+            {
+              "value": "↑"
+            }
+          ]
+        },
+        {
+          "id": "orientation",
+          "element": "select",
+          "options": [
+            {
+              "value": "Landscape"
+            },
+            {
+              "value": "Portrait"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "print-sign/print-sign.js": "cff6e49a043812366c02a6f375599c6be315c7cf392518d3d30eada07f2fe058",
+        "print-sign/print-sign.css": "127f033b4b5a45aaa4d1ed2532c1fa32fe205d2cfc84e13128a4fd7520e733f2"
+      }
+    },
+    {
+      "slug": "reading-pace",
+      "baseName": "council-reading-pace",
+      "description": "Estimate remaining fictional book-reading sessions from pages read and pages per session.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "progress",
+          "element": "progress"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "total",
+          "element": "input",
+          "type": "number",
+          "value": "120",
+          "min": "1",
+          "max": "1000"
+        },
+        {
+          "id": "read",
+          "element": "input",
+          "type": "number",
+          "value": "45",
+          "min": "0",
+          "max": "1000"
+        },
+        {
+          "id": "pace",
+          "element": "input",
+          "type": "range",
+          "value": "15",
+          "min": "5",
+          "max": "60"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "reading-pace/reading-pace.js": "e726b935d5cfcf3d0ead314144ac98bed1c4fcd20ca0d399daa707966308cb4b",
+        "reading-pace/reading-pace.css": "aa58d28f01313c17b9bcde079eb7ece154d48af8ca3b9db3c7ac4cb31d771192"
+      }
+    },
+    {
+      "slug": "rubber-stamp",
+      "baseName": "council-rubber-stamp",
+      "description": "Design a reversible decorative fictional office stamp with editable label, ink and rotation.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "stamp-area",
+          "element": "div"
+        },
+        {
+          "id": "stamp",
+          "element": "div"
+        },
+        {
+          "id": "label",
+          "element": "input",
+          "value": "FILED",
+          "maxlength": "20"
+        },
+        {
+          "id": "ink",
+          "element": "select",
+          "options": [
+            {
+              "value": "#b92f26"
+            },
+            {
+              "value": "#173c62"
+            }
+          ]
+        },
+        {
+          "id": "rotate",
+          "element": "input",
+          "type": "range",
+          "value": "-8",
+          "min": "-15",
+          "max": "15"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "rubber-stamp/rubber-stamp.js": "ef86fb5b50dde1fa4e79b408f78d5d772576a1463f0fe26be315d16c9e4e3df9",
+        "rubber-stamp/rubber-stamp.css": "9854343fcc9f4b7a6df768260dde1633027fda2dca681f7d5d328358ce4002e1"
+      }
+    },
+    {
+      "slug": "sequence-cards",
+      "baseName": "council-sequence-cards",
+      "description": "Reorder mixed-up fictional club procedures with reversible up/down controls and test the result.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sequence",
+          "element": "div"
+        },
+        {
+          "id": "check",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "sequence-cards/sequence-cards.js": "cedc9f7de9566b8bf5130d0e9ec6a2a1c9ec57dcfef2d2a5cc4e7f834ad11035",
+        "sequence-cards/sequence-cards.css": "cb333354d773067aa01f639cafda1408e6597a193173fa1cd96b80c5e332c234"
+      }
+    },
+    {
+      "slug": "shelf-order",
+      "baseName": "council-shelf-order",
+      "description": "Sort fictional books by call number, compare the current shelf order and undo individual swaps.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "shelf",
+          "element": "div"
+        },
+        {
+          "id": "a",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "4"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "element": "select",
+          "options": [
+            {
+              "value": "2"
+            },
+            {
+              "value": "1"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "4"
+            }
+          ]
+        },
+        {
+          "id": "swap",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "shelf-order/shelf-order.js": "00244c35624f231d59fc3651d873e176381a2850cb5443ee1758724fca7d2af0",
+        "shelf-order/shelf-order.css": "aa58d28f01313c17b9bcde079eb7ece154d48af8ca3b9db3c7ac4cb31d771192"
+      }
+    },
+    {
+      "slug": "table-capacity",
+      "baseName": "council-table-capacity",
+      "description": "Allocate fictional guests across tables with a seat limit and calculate unassigned guests.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tables",
+          "element": "div"
+        },
+        {
+          "id": "missing",
+          "element": "p"
+        },
+        {
+          "id": "guests",
+          "element": "input",
+          "type": "range",
+          "value": "17",
+          "min": "1",
+          "max": "40"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "1",
+          "max": "6"
+        },
+        {
+          "id": "seats",
+          "element": "input",
+          "type": "range",
+          "value": "5",
+          "min": "2",
+          "max": "8"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "table-capacity/table-capacity.js": "6a1412dd529413d0ce3679b92395f497bbc6a37dec949407a3534f0152b29f10",
+        "table-capacity/table-capacity.css": "aa58d28f01313c17b9bcde079eb7ece154d48af8ca3b9db3c7ac4cb31d771192"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Library Map docs preserve numeric options and selected text labels. All controls are toy fictional school, printing and craft models, no actual votes, booking, commerce, student records, real navigation, official stamps or external communication. Original JS/CSS stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}

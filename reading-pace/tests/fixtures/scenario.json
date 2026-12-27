@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "component": "reading-pace",
+  "scenario": "Source-specific Reading Pace native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "45/120 PAGES"
+    },
+    {
+      "kind": "text",
+      "selector": "#result",
+      "expected": "5 sessions remaining"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#total",
+        "value": "30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "30/30 PAGES"
+        },
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "0 sessions remaining"
+        },
+        {
+          "kind": "value",
+          "selector": "#read",
+          "expected": "45"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#total",
+        "value": "60"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "45/60 PAGES"
+        },
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "1 sessions remaining"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#read",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/60 PAGES"
+        },
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "4 sessions remaining"
+        }
+      ]
+    }
+  ]
+}

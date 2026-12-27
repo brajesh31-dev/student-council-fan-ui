@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "component": "equipment-list",
+  "scenario": "Source-specific Equipment List native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#shortage",
+      "expected": "6 missing items"
+    },
+    {
+      "kind": "count",
+      "selector": "#equipment .card",
+      "expected": 3
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#apply"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#shortage",
+          "expected": "4 missing items"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#received",
+        "value": "30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#shortage",
+          "expected": "4 missing items"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#apply"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#shortage",
+          "expected": "3 missing items"
+        },
+        {
+          "kind": "text",
+          "selector": "#equipment .card:first-child p",
+          "expected": "FULFILLED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#received",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#shortage",
+          "expected": "3 missing items"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#apply"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#shortage",
+          "expected": "8 missing items"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#shortage",
+          "expected": "6 missing items"
+        },
+        {
+          "kind": "value",
+          "selector": "#received",
+          "expected": ""
+        }
+      ]
+    }
+  ]
+}

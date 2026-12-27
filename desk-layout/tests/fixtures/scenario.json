@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "component": "desk-layout",
+  "scenario": "Source-specific Desk Layout native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "12 DESKS"
+    },
+    {
+      "kind": "count",
+      "selector": "#desks span",
+      "expected": 12
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#aisle"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "9 DESKS"
+        },
+        {
+          "kind": "count",
+          "selector": "#desks span",
+          "expected": 12
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#cols",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "6 DESKS"
+        },
+        {
+          "kind": "count",
+          "selector": "#desks span",
+          "expected": 9
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#aisle"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "9 DESKS"
+        },
+        {
+          "kind": "count",
+          "selector": "#desks span",
+          "expected": 9
+        }
+      ]
+    }
+  ]
+}

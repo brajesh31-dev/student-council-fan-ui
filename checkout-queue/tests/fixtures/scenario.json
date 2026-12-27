@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "component": "checkout-queue",
+  "scenario": "Source-specific Checkout Queue native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "2 WAITING"
+    },
+    {
+      "kind": "text",
+      "selector": "#last",
+      "expected": "No processed cards"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#process"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 WAITING"
+        },
+        {
+          "kind": "text",
+          "selector": "#last",
+          "expected": "Last processed: Space Almanac"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#process"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 WAITING"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#process",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 WAITING"
+        },
+        {
+          "kind": "text",
+          "selector": "#queue .card:first-child",
+          "expected": "1. Paper Crafts"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 WAITING"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": true
+        },
+        {
+          "kind": "text",
+          "selector": "#last",
+          "expected": "No processed cards"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#book",
+        "value": "Paper card"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 WAITING"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 WAITING"
+        },
+        {
+          "kind": "text",
+          "selector": "#queue .card:last-child",
+          "expected": "3. Paper card"
+        }
+      ]
+    }
+  ]
+}

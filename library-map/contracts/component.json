@@ -1,0 +1,79 @@
+{
+  "component": "library-map",
+  "baseline": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "package": "@brajesh31-dev/council-library-map",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "section": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "0",
+          "label": "Fiction"
+        },
+        {
+          "value": "1",
+          "label": "Science"
+        },
+        {
+          "value": "2",
+          "label": "Art"
+        }
+      ]
+    },
+    "shelf": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "0",
+          "label": "A"
+        },
+        {
+          "value": "1",
+          "label": "B"
+        },
+        {
+          "value": "2",
+          "label": "C"
+        }
+      ]
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "floor": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "coordinate": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "section": "change: selected toy column value",
+    "shelf": "change: selected toy row value"
+  },
+  "runtime": "library-map.js",
+  "illustration": "assets/library-map.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}

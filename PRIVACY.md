@@ -1,0 +1,7 @@
+# Synthetic local data
+
+Each independent document uses closure state for invented agenda slips/mock yes/no totals, committee tasks and urgency, toy point entries, named cyclic volunteer schedule, meeting sums, paper arithmetic, notice text preview, fixed supplies and decorative stamp/layout, mock booth/table/event slots, equipment deficits, bookshelf/queue fictitious titles, genre, toy library grid, reading unit arithmetic and puzzles. Reload and iframe switch initialize model; no demonstrated backend, persistent account or actual student record.
+
+No actual vote, political opinion, personally identifiable student data, school record, account, private notice, actual calendar/appointment, finance, real floor plan, credential or personal profiling. Host/extensions can observe DOM and normal hosting requests may be logged separately. Do not treat preview as secure record. Existing helpers don't establish a download capability; no actual printing/download executed here.
+
+Bulletin Agenda original fixed atlas/named JS, Volunteer Rotation fixed names remain source-only. Source art separate from software license; no HTML/art/examples/new declarations/media in candidate. Host supplies compatible labels and neutral fictional values; any storage, actual communications or sending need separate review. Print Sign directional glyph and Library Map abstract paper grid are decorative, not real wayfinding or targeting. [Security](SECURITY.md), [Notice](NOTICE.md), [Architecture](docs/ARCHITECTURE.md).

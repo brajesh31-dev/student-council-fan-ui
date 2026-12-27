@@ -1,0 +1,65 @@
+{
+  "component": "genre-index",
+  "baseline": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "package": "@brajesh31-dev/council-genre-index",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "query": {
+      "tag": "input",
+      "attributes": {
+        "type": "search"
+      }
+    },
+    "genre": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "All",
+          "label": "All"
+        },
+        {
+          "value": "Art",
+          "label": "Art"
+        },
+        {
+          "value": "Science",
+          "label": "Science"
+        },
+        {
+          "value": "Stories",
+          "label": "Stories"
+        }
+      ]
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "index": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "query": "input: literal lowercase title query",
+    "genre": "input: exact genre filter"
+  },
+  "runtime": "genre-index.js",
+  "illustration": "assets/genre-index.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}

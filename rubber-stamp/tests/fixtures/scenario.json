@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "component": "rubber-stamp",
+  "sourceSha256": "ef86fb5b50dde1fa4e79b408f78d5d772576a1463f0fe26be315d16c9e4e3df9",
+  "scenario": "Native literal label, ink actual hex and rotation range affect preview text/style. Reset exact label FILED, ink first option red and angle−8. Empty label allowed. Decorative stamp only, no official seal, authority, credential or export.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#stamp",
+      "expected": "FILED"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#label",
+        "value": "SAMPLE"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#stamp",
+          "expected": "SAMPLE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#ink",
+        "value": "#173c62"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#stamp",
+          "expected": "SAMPLE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#rotate",
+        "value": "15"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#stamp",
+          "expected": "SAMPLE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#stamp",
+          "expected": "FILED"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "component": "paper-estimator",
+  "baselineCommit": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "source": {
+    "entry": "index.html",
+    "script": "paper-estimator.js",
+    "style": "paper-estimator.css",
+    "art": "assets/paper-estimator.webp",
+    "sha256": {
+      "index.html": "bdbd02853721991349fd9a42c782d2f3c55513fd82a364b57784a0e04ff3b313",
+      "paper-estimator.js": "24991c513ae496f5e986a07b25f319025b07413dda9c65e7f5980e42fdaeb125",
+      "paper-estimator.css": "e529ce447dad8e4c46d5f1e7173e340c2af1aef010cefb8c9bd8b415598eb4f1",
+      "assets/paper-estimator.webp": "5c8f559bc4909af1bba8ff720601ac5d55fe1200c40f7ec6b2e9ebd1b58148e1"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/council-paper-estimator",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#copies",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "type": "number",
+        "id": "copies",
+        "min": "1",
+        "max": "1000"
+      }
+    },
+    {
+      "selector": "#per",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "per"
+      }
+    },
+    {
+      "selector": "#bundle",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "bundle",
+        "type": "number",
+        "min": "1",
+        "max": "200"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#stack",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "stack",
+        "class": "stack"
+      }
+    },
+    {
+      "selector": "#result",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "result",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Copies and bundle fields derive floor and clamp1..max (1000/200), blank or zero coerces minimum1, raw editable values not rewritten. Copies per sheet1/2/4; sheets ceil copies/per, bundles ceil sheets/bundle. Stack renders at most12 sheets, summary unused copy slots. Fictional arithmetic, no actual procurement or print production."
+}

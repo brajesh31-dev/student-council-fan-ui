@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "component": "notice-proof",
+  "sourceSha256": "ba9301a5171ef7fd8345e498c337d51e83359d3f6009cb9794d8363081bfb3c6",
+  "scenario": "Title trimmed or Untitled; body mirrored raw literal text. Metrics uses raw length only when body trimmed nonempty, otherwise zero words and zero chars even if spaces. Summary title missing first, otherwise raw body.length>limit over, else READY; empty body can be READY. No publishing/communications or student records.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "READY"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "TITLE MISSING"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": "Sample heading"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "READY"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#text",
+        "value": "   "
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#metrics",
+          "expected": "0 words · 0 characters"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#limit",
+        "value": "20"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "READY"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#text",
+        "value": "Sample notice text longer than twenty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "OVER LIMIT"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}

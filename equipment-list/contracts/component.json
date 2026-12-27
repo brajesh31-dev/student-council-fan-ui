@@ -1,0 +1,80 @@
+{
+  "component": "equipment-list",
+  "baseline": "9015ae34cfa1eb1693ed14deaae440d4ccd7edf9",
+  "package": "@brajesh31-dev/council-equipment-list",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "item": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Clipboards",
+          "label": "Clipboards"
+        },
+        {
+          "value": "Markers",
+          "label": "Markers"
+        },
+        {
+          "value": "Folders",
+          "label": "Folders"
+        }
+      ]
+    },
+    "received": {
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "0",
+        "max": "30",
+        "value": "4"
+      }
+    },
+    "apply": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "equipment": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "shortage": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "item": "read fictional category on Update",
+    "received": "read bounded whole toy count",
+    "apply": "click: replace category count if valid",
+    "reset": "click: restore initial received values"
+  },
+  "runtime": "equipment-list.js",
+  "illustration": "assets/equipment-list.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
